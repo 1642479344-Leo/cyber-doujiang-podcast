@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Sat, 12 Dec 2026 12:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 13:08:05 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -29,85 +29,81 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <item>
-      <title>赛博豆浆油条 | 12月12日：AI密码危机引发全球惊魂与具身智能数据淘金热</title>
+      <title>赛博豆浆油条 | 12月12日：AI密码防线告急与科技巨头全球博弈</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html</link>
       <guid isPermaLink="false">cyber-doujiang-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:43:10 +0000</pubDate>
-      <description><![CDATA[今日聚焦：Anthropic密码学研究引发全球AI安全惊魂，多国边境漏洞曝光高官政要隐私，具身智能数据工厂逆势融资，腾讯音乐MAU承压但商业化稳健。]]></description>
-      <itunes:summary>今日聚焦：Anthropic密码学研究引发全球AI安全惊魂，多国边境漏洞曝光高官政要隐私，具身智能数据工厂逆势融资，腾讯音乐MAU承压但商业化稳健。</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 13:08:05 +0000</pubDate>
+      <description><![CDATA[聚焦AI技术引发的全球密码安全恐慌、大模型在影视与数据工厂的深度渗透，以及美中汽车贸易与流媒体市场的巨变。]]></description>
+      <itunes:summary>聚焦AI技术引发的全球密码安全恐慌、大模型在影视与数据工厂的深度渗透，以及美中汽车贸易与流媒体市场的巨变。</itunes:summary>
       <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
 <ul>
-<li>🤖 前沿AI攻防战：Anthropic发布格密码学研究成果震撼业界，引发全球网络巨头紧急转向后量子密码迁移。</li>
-<li>💼 边境数据黑洞：安全研究员揭露多国边境系统漏洞，包括山姆·奥特曼和比尔·盖茨在内的政商名流护照数据遭曝光。</li>
-<li>🎵 音乐流媒体变局：腾讯音乐MAU面临字节汽水音乐与番茄音乐的强力分流，但付费订阅与ARPPU值逆势上涨。</li>
+<li>🔒 AI大模型突破传统密码学极限，促使全球科技巨头与美欧政府紧急加速向后量子密码标准迁移。</li>
+<li>🚗 针对美国拟议的限制中国智能网联汽车法案，中国商务部正式召集通用等多家美企展开严正交涉。</li>
+<li>🤖 具身智能行业资本虽然面临退潮，但“左手数据右手整机”的创新模式正成为赛道逆势突围的新风口。</li>
 </ul>
 <h2>🤖 科技与 AI 动态</h2>
-<h3>AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂</h3>
-<p><img alt="AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0,0,92.466247558594,94.906056078174" /><br />
-近期涌现的一系列AI生成短剧试图模仿低成本粉丝自制剧的风格，却缺乏人类业余爱好者在作品中倾注的真挚情感与草根独创性。<br />
+<h3>AI低成本粉丝短片泛滥：失去人类温情的影像模仿秀</h3>
+<p><img alt="AI低成本粉丝短片泛滥：失去人类温情的影像模仿秀" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0,0,92.466247558594,94.906056078174" /><br />
+近期网络上涌现大量由AI生成的低成本粉丝向短片，试图模仿过去爆火的民间同人创意，但却被批评缺乏人类创作者特有的温情与巧思。<br />
 👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
-<h3>开源开发者打造P2P去中心化无服务器纯净互联网</h3>
-<p><img alt="开源开发者打造P2P去中心化无服务器纯净互联网" src="https://opengraph.githubassets.com/feb8496dc0d777fd017cb6c8ef27caf62b0ccb66f1bff5f8247613c099c5abf8/plainprince/pwb" /><br />
-基于Rust语言开发的PlainWeb项目实现了一个无中心服务器、原生去中心化搜索与分布式域名的点对点网络。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-2">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
-<h3>以15分钟极限游戏生成作为评估AI模型的创新基准</h3>
-<p>极客社区提出一项全新的AI能力基准测试：要求大模型在15分钟内通过单次提示词纯程序化生成可玩游戏。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-3">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
 <h2>💼 财经与商业</h2>
-<h3>美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露</h3>
-<p><img alt="美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露" src="https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&amp;w=1920&amp;h=1080" /><br />
-独立安全研究员发现尼日利亚、埃塞俄比亚等多国边境控制系统存在严重漏洞，导致大批全球名流的护照与生物识别数据曝光。<br />
+<h3>亚马逊旗下的Fauna机器人：人形机器人离大众还有多远</h3>
+<p><img alt="亚马逊旗下的Fauna机器人：人形机器人离大众还有多远" src="https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&amp;w=1920&amp;h=1080" /><br />
+被亚马逊收购的Fauna Robotics正致力于打造“面向所有人”的亲民机器人，但在近期公开演示中其人形产品仍显稚嫩，商业化落地尚需时日。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-2">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>16岁高中生熬夜打造AI副业：单日斩获超2万美元销售额</h3>
+<p><img alt="16岁高中生熬夜打造AI副业：单日斩获超2万美元销售额" src="https://image.cnbcfm.com/api/v1/image/108566694-1796759871856-IMG_6954.png?v=1796935394&amp;w=1920&amp;h=1080" /><br />
+16岁高中生埃文·考克森利用AI视频生成平台打造电车营销副业，单日营收突破2.27万美元，折射出AI时代全新的创业机遇与速朽特征。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-3">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>反对贸易限制：中国商务部紧急召集美系车企展开严正交涉</h3>
+<p><img alt="反对贸易限制：中国商务部紧急召集美系车企展开严正交涉" src="https://image.cnbcfm.com/api/v1/image/108287621-1775513335373-NYIAS_04022026_DeVries-101.jpg?v=1775513990&amp;w=1920&amp;h=1080" /><br />
+针对美国国会推动的智能网联汽车限制法案，中国商务部日前正式召集通用汽车等美资车企负责人，呼吁共同维护全球汽车供应链稳定。<br />
 👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
-<h3>美国最大二手车拍卖商Manheim：不惧数字新势力挑战</h3>
-<p><img alt="美国最大二手车拍卖商Manheim：不惧数字新势力挑战" src="https://image.cnbcfm.com/api/v1/image/108565887-1796675649239-UPDATED_261204_cn-03-con_manheim_finalized_sequence_Copy_0100_00_39_01Still005.png?v=1796676160&amp;w=1920&amp;h=1080" /><br />
-面对Carvana与Openlane等线上二手车平台的竞争，全美最大批发拍卖商Manheim依托其庞大实体网络展现出强劲增长势头。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
-<h3>《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元</h3>
-<p><img alt="《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元" src="https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&amp;w=1920&amp;h=1080" /><br />
-随着多部好莱坞超级大片即将上映，StubHub和eBay等第三方平台的电影票转售价格暴涨，部分黄牛票飙升至600美元。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
-<h3>AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战</h3>
-<p><img alt="AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战" src="https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&amp;w=1920&amp;h=1080" /><br />
-面对AI加剧的空前网络安全威胁，全球安全软件与事件响应团队连轴运转，企业争相高薪招募急需的安全专业人才。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
 <h2>🌍 国际时政与全球要闻</h2>
-<h3>塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡</h3>
-<p><img alt="塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg" /><br />
-塞尔维亚贝尔格莱德附近一家大型炸药厂突发剧烈爆炸，导致多人死亡、数百人受伤，周边数千居民紧急疏散。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
-<h3>加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿</h3>
-<p><img alt="加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" /><br />
-汗尤尼斯纳赛尔医院的医护人员冒着空袭危险，成功从一名在以色列空袭中身亡的孕妇腹中剖腹产下一名健康的男婴。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
-<h3>瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁</h3>
-<p><img alt="瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" /><br />
-第三方支付服务商Apexx发生安全事件，导致瑞安航空、捷特航空等欧洲航司的数十万乘客个人信息遭到非授权访问。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
-<h3>金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权</h3>
-<p><img alt="金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg" /><br />
-热门歌曲《Somebody That I Used To Know》原唱Gotye向法院起诉Doechii及其厂牌侵权，索赔至少1000万美元。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-11">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>加沙医护奇迹接生：空袭遇难孕妇腹中胎儿成功获救</h3>
+<p><img alt="加沙医护奇迹接生：空袭遇难孕妇腹中胎儿成功获救" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" /><br />
+加沙汗尤尼斯纳赛尔医院的医护人员克服重重困难，成功通过紧急剖宫产手术，从一名在空袭中身亡的巴勒斯坦孕妇腹中救出新生婴儿。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-5">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>流亡九年后：加泰罗尼亚前分离派领袖卡莱斯重返西班牙</h3>
+<p><img alt="流亡九年后：加泰罗尼亚前分离派领袖卡莱斯重返西班牙" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg" /><br />
+在西班牙最高法院解除逮捕令后，加泰罗尼亚前分离派领导人卡莱斯·普伊格德蒙特乘包机返回巴塞罗那，结束了长达九年的海外流亡生涯。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-6">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>瑞安航空与Jet2遭遇重大数据泄露：超57万乘客隐私受影响</h3>
+<p><img alt="瑞安航空与Jet2遭遇重大数据泄露：超57万乘客隐私受影响" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" /><br />
+欧洲多家知名航空公司及旅游服务平台因第三方支付系统遭到网络攻击，导致数十万乘客的个人身份及预订信息发生数据泄露。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
 <h2>🇨🇳 国内热点与社会民生</h2>
-<h3>中央经济工作会议在北京举行，释放扩大内需与就业优先重磅信号</h3>
-<p>中央经济工作会议总结2026年经济工作并部署2027年任务，明确提出把实施扩大内需战略和就业优先战略摆在突出位置。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>第17期中德高级军官安全政策研讨班在德国圆满举行</h3>
+<p>第17期中德高级军官安全政策研讨班日前在德国举行，两国军方代表就防务政策、地区形势及双边军事合作达成深化互信共识。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-8">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>广西北部湾暖冬旅游热度持续攀升：海丝风光与边关风情引客来</h3>
+<p>依托温润气候与独特的滨海边关资源，广西北部湾地区的冬游热度持续走高，平陆运河通航与沿边自驾游成为拉动冬季文旅消费的新增长点。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-9">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
 <h2>💡 行业深度与商业洞察</h2>
-<h3>鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑</h3>
-<p><img alt="鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑" src="https://images.tmtpost.com/uploads/images/2026/12/2487fd97dce2b2de418be445e78785f5_1797070045.jpg" /><br />
-成立不足两年半的鹿明机器人逆势斩获数亿元A+轮融资，选择成为行业“卖铲人”专注于提供具身智能训练数据。<br />
+<h3>斩获数亿元融资：鹿明机器人如何切入具身智能数据新蓝海</h3>
+<p><img alt="斩获数亿元融资：鹿明机器人如何切入具身智能数据新蓝海" src="https://images.tmtpost.com/uploads/images/2026/12/2487fd97dce2b2de418be445e78785f5_1797070045.jpg" /><br />
+成立不足两年的鹿明机器人逆势完成数亿元A+轮融资，其独特定位不仅做整机硬件，更是致力于打造解决行业痛点的具身智能数据工厂。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-10">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>固态变压器赛道持续躁动：中科海奥斩获关键均压专利</h3>
+<p><img alt="固态变压器赛道持续躁动：中科海奥斩获关键均压专利" src="https://images.tmtpost.com/uploads/images/2026/12/9310b7b3c8b49363775b0c3e3dc2d263_1797070023.jpg" /><br />
+随着数据中心高压直流架构的爆发，固态变压器（SST）赛道半年内涌现近百家玩家，中科海奥最新拿下的IGBT动态均压专利凸显技术攻坚战的激烈。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-11">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>AI密码惊魂周：从Claude规则收紧到全球基础设施紧急换锁</h3>
+<p><img alt="AI密码惊魂周：从Claude规则收紧到全球基础设施紧急换锁" src="https://images.tmtpost.com/uploads/images/2026/12/3cb75fc5583b911070e99b9dc939f622_1797070021.jpg" /><br />
+Anthropic封禁AI密码破解工具开发引发行业震动，随后美欧政府与九大科技巨头联合发布声明，催促全球系统加速向后量子密码标准迁移。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-12">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>腾讯系音乐MAU单年大跌千万：字节跳动免费模式加速重构格局</h3>
+<p><img alt="腾讯系音乐MAU单年大跌千万：字节跳动免费模式加速重构格局" src="https://images.tmtpost.com/uploads/images/2026/12/45275ba609d1b68d9b7e0c777261891c_1797069318.jpg" /><br />
+最新数据显示腾讯音乐旗下App遭遇千万级月活下滑，而字节系汽水与番茄音乐凭借免费+广告的生态链路在下沉市场高歌猛进。<br />
 👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-13">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
-<h3>全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁</h3>
-<p><img alt="全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁" src="https://images.tmtpost.com/uploads/images/2026/12/3cb75fc5583b911070e99b9dc939f622_1797070021.jpg" /><br />
-Anthropic的密码学研究成果引发市场对加密货币大跌与全球网络安全恐慌，促使巨头紧急推动后量子密码迁移。<br />
-👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-14">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
 <h2>🔍 本期播客深度拆解话题</h2>
 <ol>
-<li>全球密码惊魂周：AI逼近密码学底线与后量子加密迁移</li>
-<li>具身智能降温下的数据荒：鹿明机器人逆势获数亿融资的商业逻辑</li>
-<li>免费模式对决付费墙：腾讯音乐MAU下滑与字节音乐的商业化边界</li>
+<li>密码惊魂周：AI如何逼迫全球基础设施紧急换锁？</li>
+<li>具身智能的“数据工厂”模式与赛道资本焦虑</li>
+<li>流媒体与音乐市场的暗战：腾讯系MAU下滑与字节免费模式</li>
 </ol>]]></content:encoded>
-      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.mp3" length="9293040" type="audio/mpeg" />
-      <itunes:duration>00:12:54</itunes:duration>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.mp3" length="8106229" type="audio/mpeg" />
+      <itunes:duration>00:11:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
