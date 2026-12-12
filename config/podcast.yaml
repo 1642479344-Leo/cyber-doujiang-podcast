@@ -1,0 +1,48 @@
+podcast:
+  title: "赛博豆浆油条"
+  subtitle: "阿乐的每日晨间深度新闻播客"
+  description: "每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。"
+  author: "阿乐 & AI 晨间编辑部"
+  email: "podcast@example.com"
+  language: "zh-cn"
+  category: "News"
+  subcategory: "Daily News"
+  explicit: false
+  cover_filename: "cover.jpg"
+  # 部署到 GitHub Pages 后，可通过环境变量 SITE_BASE_URL 自动注入（例如 https://<user>.github.io/<repo>）
+  # 也可直接在此填写你的 GitHub Pages 地址作为默认值
+  site_base_url: ""
+
+schedule:
+  timezone: "Asia/Shanghai"
+  retention_days: 30
+
+script:
+  # 每日固定开场问候模板（支持 {month} {day} {weekday} 占位符）
+  opening_greeting_template: "早安，阿乐，今天是{month}月{day}号{weekday}，接下来为你播报今天的赛博豆浆新闻。"
+  target_chars_min: 3800
+  target_chars_max: 4500
+  deep_dive_count: 3
+
+hosts:
+  host_a:
+    name: "豆浆"
+    role: "沉稳理性的新闻主理人，负责开场、核心事实播报与结构引导"
+    voice: "zh-CN-YunjianNeural"
+    rate: "+2%"
+    pitch: "+0Hz"
+  host_b:
+    name: "油条"
+    role: "敏锐风趣的深度评论搭档，负责补充背景、商业洞察与互动提问"
+    voice: "zh-CN-XiaoxiaoNeural"
+    rate: "+2%"
+    pitch: "+0Hz"
+
+audio:
+  bitrate: "96k"
+  sample_rate: 44100
+  channels: 1
+  pause_same_speaker_ms: 250
+  pause_speaker_switch_ms: 450
+  pause_section_switch_ms: 900
+  target_dbfs: -16.0

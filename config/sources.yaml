@@ -1,0 +1,78 @@
+# 五大板块新闻 RSS 源配置（支持中英文混合，AI 会统一翻译整合为中文深度播客与早报）
+# 可随时增删或调整每板块的 max_items 配额
+
+fetch:
+  lookback_hours: 30
+  timeout_seconds: 15
+  max_workers: 8
+  dedup_similarity_threshold: 0.65
+
+categories:
+  - id: "tech_ai"
+    name: "科技与 AI 动态"
+    max_items: 10
+    feeds:
+      - name: "36氪"
+        url: "https://36kr.com/feed"
+      - name: "少数派"
+        url: "https://sspai.com/feed"
+      - name: "Hacker News Frontpage"
+        url: "https://hnrss.org/frontpage"
+      - name: "TechCrunch AI"
+        url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+      - name: "The Verge"
+        url: "https://www.theverge.com/rss/index.xml"
+      - name: "MIT Technology Review"
+        url: "https://www.technologyreview.com/feed/"
+
+  - id: "finance_business"
+    name: "财经与商业"
+    max_items: 8
+    feeds:
+      - name: "FT 中文网"
+        url: "https://www.ftchinese.com/rss/feed"
+      - name: "CNBC Top News"
+        url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+      - name: "Yahoo Finance"
+        url: "https://finance.yahoo.com/news/rssindex"
+      - name: "华尔街日报中文网"
+        url: "https://cn.wsj.com/zh-hans/rss"
+
+  - id: "world"
+    name: "国际时政与全球要闻"
+    max_items: 8
+    feeds:
+      - name: "BBC 中文"
+        url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"
+      - name: "BBC World"
+        url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      - name: "联合早报国际"
+        url: "https://www.zaobao.com/rss/realtime/world"
+      - name: "The Guardian World"
+        url: "https://www.theguardian.com/world/rss"
+
+  - id: "china"
+    name: "国内热点与社会民生"
+    max_items: 8
+    feeds:
+      - name: "联合早报中国"
+        url: "https://www.zaobao.com/rss/realtime/china"
+      - name: "澎湃新闻"
+        url: "https://rsshub.app/thepaper/featured"
+      - name: "界面新闻"
+        url: "https://rsshub.app/jiemian/list/4"
+      - name: "中新网要闻"
+        url: "https://www.chinanews.com.cn/rss/scroll-news.xml"
+
+  - id: "deep_insight"
+    name: "行业深度与商业洞察"
+    max_items: 6
+    feeds:
+      - name: "虎嗅网"
+        url: "https://www.huxiu.com/rss/0.xml"
+      - name: "钛媒体"
+        url: "https://www.tmtpost.com/rss.xml"
+      - name: "爱范儿"
+        url: "https://www.ifanr.com/feed"
+      - name: "The Economist Business"
+        url: "https://www.economist.com/business/rss.xml"
