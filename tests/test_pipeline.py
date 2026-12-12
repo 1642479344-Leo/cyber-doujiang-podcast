@@ -8,7 +8,13 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from src.fetcher import NewsItem, clean_html, deduplicate_items, is_similar_title
+from src.fetcher import (
+    NewsItem,
+    clean_html,
+    deduplicate_items,
+    extract_image_from_html,
+    is_similar_title,
+)
 from src.notifier import build_wechat_message
 from src.publisher import (
     format_duration_hms,
@@ -31,6 +37,13 @@ class TestFetcher(unittest.TestCase):
         raw = "<p>Hello <b>World</b> &amp; 赛博豆浆</p><script>alert(1)</script>"
         self.assertEqual(clean_html(raw), "Hello World & 赛博豆浆")
         self.assertTrue(clean_html("一" * 100, max_len=20).endswith("…"))
+
+    def test_extract_image_from_html_skips_trackers(self) -> None:
+        raw = (
+            '<img src="https://example.com/pixel.gif" />'
+            '<img src="https://cdn.example.com/photo.jpg" />'
+        )
+        self.assertEqual(extract_image_from_html(raw), "https://cdn.example.com/photo.jpg")
 
     def test_deduplicate_items_removes_similar_titles(self) -> None:
         items = [
@@ -144,7 +157,27 @@ class TestPublisherAndNotifier(unittest.TestCase):
                 file_size_bytes=14_500_000,
                 podcast_cfg=podcast_cfg,
                 site_base_url=base_url,
+                highlights=["🔥 看点一"],
+                articles=[
+                    {
+                        "article_id": "art-1",
+                        "category_id": "tech_ai",
+                        "category_name": "🤖 科技与 AI 动态",
+                        "title": "中文大标题测试",
+                        "summary": "这是核心摘要简介。",
+                        "full_text": "第一段详细中文全文。\n\n第二段深度解读。",
+                        "image_url": "https://cdn.example.com/cover.jpg",
+                        "source": "The Verge",
+                        "source_url": "https://example.com/story",
+                    }
+                ],
             )
+
+            ep_html = (docs_dir / "episodes/2026-12-12.html").read_text(encoding="utf-8")
+            self.assertIn("中文大标题测试", ep_html)
+            self.assertIn("https://cdn.example.com/cover.jpg", ep_html)
+            self.assertIn("点击展开详细中文全文", ep_html)
+            self.assertIn("第一段详细中文全文。", ep_html)
 
             # 校验 30 天滚动清理生效
             self.assertFalse(old_mp3.exists())

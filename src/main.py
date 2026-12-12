@@ -129,11 +129,12 @@ def main(argv: list[str] | None = None) -> int:
         logger.info("--dry-run 模式完成，已跳过撰稿、TTS 与推送。")
         return 0
 
-    # 2. AI 两阶段撰稿（图文早报 + 15-20 分钟双人逐字稿）
+    # 2. AI 两阶段撰稿（中文图文卡片+全文 + 15-20 分钟双人逐字稿）
     episode_script = generate_episode_script(
         target_date=target_date,
         news_by_category=news_by_category,
         podcast_cfg=podcast_cfg,
+        site_base_url=site_base_url,
     )
 
     # 3. Edge-TTS 双人语音合成 + FFmpeg 拼接归一化
@@ -146,7 +147,7 @@ def main(argv: list[str] | None = None) -> int:
         episode_title=episode_script.episode_title,
     )
 
-    # 4. 更新 Apple 播客 feed.xml、移动端网页与 30 天滚动清理
+    # 4. 更新 Apple 播客 feed.xml、移动端中文图文卡片页与 30 天滚动清理
     record = publish_episode(
         docs_dir=docs_dir,
         date_str=date_str,
@@ -158,6 +159,8 @@ def main(argv: list[str] | None = None) -> int:
         file_size_bytes=file_size_bytes,
         podcast_cfg=podcast_cfg,
         site_base_url=site_base_url,
+        highlights=episode_script.highlights,
+        articles=[art.to_dict() for art in episode_script.articles],
     )
 
     # 5. 微信推送

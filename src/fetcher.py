@@ -1,4 +1,4 @@
-"""RSS 新闻抓取、时间窗过滤、文本清洗与跨源去重模块。"""
+"""RSS 新闻抓取、配图提取、正文补抓、时间窗过滤与跨源去重模块。"""
 
 from __future__ import annotations
 
@@ -11,12 +11,14 @@ import logging
 import re
 from dataclasses import asdict, dataclass
 from typing import Any, Dict, List, Optional, Tuple
+from urllib.parse import urljoin
 
 logger = logging.getLogger(__name__)
 
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; CyberDoujiangPodcastBot/1.0; "
-    "+https://github.com/daily-news-podcast)"
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/125.0.0.0 Safari/537.36"
 )
 
 
@@ -29,6 +31,8 @@ class NewsItem:
     summary: str
     url: str
     published_iso: str
+    image_url: str = ""
+    article_text: str = ""
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -60,6 +64,56 @@ def clean_html(raw_text: str, max_len: int = 360) -> str:
     if len(text) > max_len:
         text = text[: max_len - 1].rstrip() + "…"
     return text
+
+
+def extract_image_from_html(raw_html: str, base_url: str = "") -> str:
+    """从 RSS 摘要或 HTML 片段中提取第一张有效新闻配图 URL。"""
+    if not raw_html:
+        return ""
+    candidates = re.findall(
+        r'<img[^>]+(?:src|data-src)=["\']([^"\']+)["\']',
+        raw_html,
+        flags=re.IGNORECASE,
+    )
+    for src in candidates:
+        url = html.unescape(src).strip()
+        if not url or url.startswith("data:"):
+            continue
+        lower = url.lower()
+        # 过滤掉 1x1 追踪像素、小图标和广告统计图
+        if any(
+            skip in lower
+            for skip in ("pixel", "tracker", "beacon", "doubleclick", "favicon", "emoji", "avatar")
+        ):
+            continue
+        if base_url and not url.startswith(("http://", "https://")):
+            url = urljoin(base_url, url)
+        if url.startswith(("http://", "https://")):
+            return url
+    return ""
+
+
+def _extract_image_from_entry(entry: Any, raw_html: str, link: str) -> str:
+    """按优先级从 feedparser 条目中提取配图 URL。"""
+    for field in ("media_content", "media_thumbnail"):
+        media_list = entry.get(field) or []
+        for media in media_list:
+            if isinstance(media, dict):
+                url = str(media.get("url") or "").strip()
+                if url.startswith(("http://", "https://")):
+                    return url
+
+    for enc in entry.get("enclosures") or []:
+        if isinstance(enc, dict):
+            mime = str(enc.get("type") or "").lower()
+            href = str(enc.get("href") or enc.get("url") or "").strip()
+            if href.startswith(("http://", "https://")) and (
+                mime.startswith("image/")
+                or href.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+            ):
+                return href
+
+    return extract_image_from_html(raw_html, base_url=link)
 
 
 def normalize_title(title: str) -> str:
@@ -147,9 +201,14 @@ def _fetch_single_feed(
         effective_dt = pub_dt or now_utc
 
         raw_summary = entry.get("summary") or entry.get("description") or ""
-        if not raw_summary and entry.get("content"):
-            raw_summary = entry["content"][0].get("value", "")
-        summary = clean_html(raw_summary, max_len=320)
+        raw_content = ""
+        if entry.get("content"):
+            raw_content = entry["content"][0].get("value", "")
+        combined_raw = raw_content or raw_summary
+        summary = clean_html(raw_summary or raw_content, max_len=360)
+        image_url = _extract_image_from_entry(entry, combined_raw, link)
+        # 如果 RSS 自带全文 content，直接先保留一份
+        initial_article = clean_html(raw_content, max_len=2400) if len(raw_content) > 400 else ""
 
         results.append(
             (
@@ -162,12 +221,91 @@ def _fetch_single_feed(
                     summary=summary,
                     url=link,
                     published_iso=effective_dt.isoformat(),
+                    image_url=image_url,
+                    article_text=initial_article,
                 ),
             )
         )
 
     logger.info("RSS [%s] 获取 %d 条近期新闻", feed_name, len(results))
     return results
+
+
+def _enrich_single_article(item: NewsItem, timeout_seconds: int = 10) -> None:
+    """抓取原网页，补全 og:image 配图与干净正文文本（用于 AI 生成详细中文全文）。"""
+    import requests  # type: ignore
+    from bs4 import BeautifulSoup  # type: ignore
+
+    if not item.url or not item.url.startswith(("http://", "https://")):
+        return
+
+    try:
+        resp = requests.get(
+            item.url,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"},
+            timeout=timeout_seconds,
+            allow_redirects=True,
+        )
+        resp.raise_for_status()
+        content_type = resp.headers.get("Content-Type", "").lower()
+        if "html" not in content_type and "xml" not in content_type:
+            return
+        resp.encoding = resp.apparent_encoding or resp.encoding
+        soup = BeautifulSoup(resp.text, "html.parser")
+    except Exception as exc:  # noqa: BLE001
+        logger.debug("补抓原文失败 [%s]: %s", item.title[:24], exc)
+        return
+
+    # 1. 补全 og:image / twitter:image 配图
+    if not item.image_url:
+        for meta_prop in (
+            ("property", "og:image"),
+            ("name", "twitter:image"),
+            ("property", "og:image:url"),
+        ):
+            tag = soup.find("meta", attrs={meta_prop[0]: meta_prop[1]})
+            if tag and tag.get("content"):
+                candidate = urljoin(item.url, str(tag["content"]).strip())
+                if candidate.startswith(("http://", "https://")):
+                    item.image_url = candidate
+                    break
+
+    # 2. 提取正文段落
+    if len(item.article_text) < 350:
+        for bad in soup(["script", "style", "noscript", "nav", "header", "footer", "aside", "form"]):
+            bad.decompose()
+        container = soup.find("article") or soup.find("main") or soup.body
+        if container:
+            paragraphs = []
+            for p in container.find_all("p"):
+                txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+                if len(txt) >= 25:
+                    paragraphs.append(txt)
+            joined = "\n".join(paragraphs)
+            if len(joined) > len(item.article_text):
+                item.article_text = joined[:2600]
+
+
+def enrich_selected_articles(
+    items: List[NewsItem], timeout_seconds: int = 10, max_workers: int = 8
+) -> None:
+    """并发为入选的新闻补抓配图和原文正文。"""
+    if not items:
+        return
+    logger.info("正在为 %d 条精选新闻补抓原文正文与配图...", len(items))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
+        futures = [
+            executor.submit(_enrich_single_article, item, timeout_seconds)
+            for item in items
+        ]
+        for fut in futures:
+            try:
+                fut.result()
+            except Exception:  # noqa: BLE001
+                continue
+    with_img = sum(1 for it in items if it.image_url)
+    with_body = sum(1 for it in items if len(it.article_text) >= 200)
+    logger.info("补抓完成：%d/%d 条含配图，%d/%d 条含详细正文", with_img, len(items), with_body, len(items))
 
 
 def fetch_all_news(sources_config: Dict[str, Any]) -> Dict[str, List[NewsItem]]:
@@ -210,7 +348,6 @@ def fetch_all_news(sources_config: Dict[str, Any]) -> Dict[str, List[NewsItem]]:
             except Exception as exc:  # noqa: BLE001
                 logger.warning("板块 %s 抓取异常: %s", cat_id, exc)
 
-    # 全局去重池，避免跨板块重复报道同一条大新闻
     seen_global: List[NewsItem] = []
     final_by_category: Dict[str, List[NewsItem]] = {}
 
@@ -221,7 +358,6 @@ def fetch_all_news(sources_config: Dict[str, Any]) -> Dict[str, List[NewsItem]]:
         ordered_items = [pair[1] for pair in dated_items]
         deduped = deduplicate_items(ordered_items, threshold=dedup_threshold)
 
-        # 均衡每个信息源的占比（每源单板块最多取 4 条，防止单一刷屏源占满）
         source_counts: Dict[str, int] = {}
         selected: List[NewsItem] = []
         limit = max_items_map[cat_id]

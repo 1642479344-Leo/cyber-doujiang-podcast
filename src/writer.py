@@ -1,4 +1,4 @@
-"""AI 深度撰稿引擎：两阶段生成图文早报 Markdown 与 15-20 分钟双人对话播客逐字稿。"""
+"""AI 深度撰稿引擎：生成中文图文早报卡片（含大标题、配图、核心摘要、详细中文全文）与双人对话播客逐字稿。"""
 
 from __future__ import annotations
 
@@ -7,14 +7,22 @@ import json
 import logging
 import os
 import re
-from dataclasses import dataclass
-from typing import Any, Dict, List, Optional
+from dataclasses import asdict, dataclass
+from typing import Any, Dict, List, Optional, Tuple
 
-from src.fetcher import NewsItem
+from src.fetcher import NewsItem, enrich_selected_articles
 
 logger = logging.getLogger(__name__)
 
 WEEKDAY_ZH = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
+
+CATEGORY_EMOJI_MAP = {
+    "tech_ai": "🤖 科技与 AI 动态",
+    "finance_business": "💼 财经与商业",
+    "world": "🌍 国际时政与全球要闻",
+    "china": "🇨🇳 国内热点与社会民生",
+    "deep_insight": "💡 行业深度与商业洞察",
+}
 
 
 @dataclass
@@ -25,10 +33,28 @@ class DialogueLine:
 
 
 @dataclass
+class ArticleCard:
+    article_id: str
+    category_id: str
+    category_name: str
+    title: str
+    summary: str
+    full_text: str
+    image_url: str
+    source: str
+    source_url: str
+
+    def to_dict(self) -> Dict[str, Any]:
+        return asdict(self)
+
+
+@dataclass
 class EpisodeScript:
     date_str: str
     episode_title: str
     summary_one_liner: str
+    highlights: List[str]
+    articles: List[ArticleCard]
     wechat_markdown: str
     deep_dive_topics: List[str]
     dialogue: List[DialogueLine]
@@ -50,13 +76,9 @@ def build_opening_greeting(target_date: datetime.date, template: str) -> str:
 def sanitize_for_tts(text: str) -> str:
     """清洗不适合语音朗读的 Markdown 符号、URL 与多余标点。"""
     cleaned = text or ""
-    # 移除 markdown 链接 [文本](url) -> 文本
     cleaned = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cleaned)
-    # 移除裸 URL
     cleaned = re.sub(r"https?://\S+", "", cleaned)
-    # 移除 markdown 粗体/斜体/代码/标题符号
     cleaned = re.sub(r"[`*_#>~]", "", cleaned)
-    # 合并多余空白
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
     return cleaned
 
@@ -73,7 +95,6 @@ def extract_json_payload(raw_text: str) -> Any:
     except json.JSONDecodeError:
         pass
 
-    # 尝试定位最外层 {} 或 []
     obj_start = text.find("{")
     arr_start = text.find("[")
     candidates = [idx for idx in (obj_start, arr_start) if idx != -1]
@@ -87,7 +108,6 @@ def extract_json_payload(raw_text: str) -> Any:
         raise ValueError("LLM 输出 JSON 截断或不完整")
 
     snippet = text[start : end + 1]
-    # 清理常见的尾随逗号
     snippet = re.sub(r",\s*([}\]])", r"\1", snippet)
     return json.loads(snippet)
 
@@ -138,7 +158,7 @@ class LLMClient:
                 contents=user_prompt,
                 config=types.GenerateContentConfig(
                     system_instruction=system_prompt,
-                    temperature=0.6,
+                    temperature=0.5,
                     max_output_tokens=max_tokens,
                 ),
             )
@@ -153,28 +173,90 @@ class LLMClient:
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            temperature=0.6,
+            temperature=0.5,
             max_tokens=max_tokens,
         )
         return response.choices[0].message.content or ""
 
 
-def _format_news_context(news_by_category: Dict[str, List[NewsItem]]) -> str:
-    """将抓取的原始新闻整理为结构化提示词素材。"""
+def _prepare_indexed_candidates(
+    news_by_category: Dict[str, List[NewsItem]],
+    per_category_limit: int = 4,
+) -> Tuple[Dict[str, NewsItem], str]:
+    """为各板块候选新闻分配唯一 ID，补抓正文与配图，并构造提示词素材。"""
+    candidates: List[NewsItem] = []
+    for items in news_by_category.values():
+        candidates.extend(items[:per_category_limit])
+
+    # 并发补抓原文正文与 og:image 配图
+    enrich_selected_articles(candidates)
+
+    id_map: Dict[str, NewsItem] = {}
     blocks: List[str] = []
+    counter = 1
+
     for cat_id, items in news_by_category.items():
-        if not items:
+        subset = items[:per_category_limit]
+        if not subset:
             continue
-        cat_name = items[0].category_name
-        lines = [f"### 板块：{cat_name} ({cat_id})"]
-        for idx, item in enumerate(items, start=1):
+        cat_label = CATEGORY_EMOJI_MAP.get(cat_id, subset[0].category_name)
+        lines = [f"### 板块：{cat_label} (category_id={cat_id})"]
+        for item in subset:
+            item_id = f"N{counter}"
+            counter += 1
+            id_map[item_id] = item
+            body_preview = (item.article_text or item.summary or "无")[:1400]
             lines.append(
-                f"{idx}. [{item.source}] {item.title}\n"
-                f"   摘要: {item.summary or '无'}\n"
-                f"   链接: {item.url}"
+                f"[{item_id}] 来源: {item.source} | 有配图: {'是' if item.image_url else '否'}\n"
+                f"标题: {item.title}\n"
+                f"正文/摘要: {body_preview}"
             )
-        blocks.append("\n".join(lines))
-    return "\n\n".join(blocks)
+        blocks.append("\n\n".join(lines))
+
+    return id_map, "\n\n".join(blocks)
+
+
+def render_briefing_markdown(
+    highlights: List[str],
+    articles: List[ArticleCard],
+    deep_dive_titles: List[str],
+    episode_page_url: str = "",
+) -> str:
+    """将结构化中文新闻卡片拼装为清晰的 Markdown（供微信推送与 Apple 播客简介使用）。"""
+    lines: List[str] = []
+    if highlights:
+        lines.append("## 📋 今日三大核心看点")
+        for hl in highlights:
+            lines.append(f"- {hl}")
+        lines.append("")
+
+    # 按板块分组保持原有顺序
+    grouped: Dict[str, List[ArticleCard]] = {}
+    for art in articles:
+        grouped.setdefault(art.category_name, []).append(art)
+
+    for cat_name, cat_articles in grouped.items():
+        lines.append(f"## {cat_name}")
+        lines.append("")
+        for art in cat_articles:
+            lines.append(f"### {art.title}")
+            if art.image_url:
+                lines.append(f"![{art.title}]({art.image_url})")
+            lines.append(f"{art.summary}")
+            if episode_page_url:
+                lines.append(
+                    f"👉 [📖 点击阅读详细中文全文]({episode_page_url}#{art.article_id}) · 来源：{art.source}"
+                )
+            else:
+                lines.append(f"来源：{art.source}")
+            lines.append("")
+
+    if deep_dive_titles:
+        lines.append("## 🔍 本期播客深度拆解话题")
+        for idx, topic in enumerate(deep_dive_titles, start=1):
+            lines.append(f"{idx}. {topic}")
+
+    return "\n".join(lines).strip()
 
 
 def enforce_opening_greeting(
@@ -197,9 +279,10 @@ def generate_episode_script(
     target_date: datetime.date,
     news_by_category: Dict[str, List[NewsItem]],
     podcast_cfg: Dict[str, Any],
+    site_base_url: str = "",
     llm_client: Optional[LLMClient] = None,
 ) -> EpisodeScript:
-    """两阶段生成当日完整图文早报与 15-20 分钟双人播客逐字稿。"""
+    """两阶段生成当日完整中文图文卡片（含详细中文全文）与 15-20 分钟双人播客逐字稿。"""
     client = llm_client or LLMClient()
     date_str = target_date.strftime("%Y-%m-%d")
     date_zh = f"{target_date.month}月{target_date.day}日"
@@ -218,41 +301,55 @@ def generate_episode_script(
     host_a = hosts_cfg.get("host_a", {"name": "豆浆", "role": "主理人"})
     host_b = hosts_cfg.get("host_b", {"name": "油条", "role": "深度评论搭档"})
 
-    news_context = _format_news_context(news_by_category)
-    if not news_context.strip():
+    id_map, news_context = _prepare_indexed_candidates(news_by_category, per_category_limit=4)
+    if not id_map:
         raise RuntimeError("今日未抓取到任何有效新闻，中止生成。")
 
-    # ---------- 阶段一：选题策划与图文早报生成 ----------
+    # ---------- 阶段一：精选新闻 + 生成中文大标题、核心摘要、详细中文全文 ----------
     stage1_system = (
-        "你是播客《赛博豆浆油条》的首席晨间新闻主编。你擅长从全球中英文资讯中提炼高价值信息，"
-        "用中文撰写逻辑清晰、信息密度高、适合手机快速阅读的图文早报，并挑出最值得深度拆解的重磅热点。"
-        "你必须严格输出合法 JSON，不要输出任何额外解释。"
+        "你是播客《赛博豆浆油条》的首席晨间新闻主编。你擅长将全球中英文新闻编译整理为"
+        "通顺专业、信息详实的纯中文深度报道。\n"
+        "硬性要求：\n"
+        "1. 所有标题、摘要和全文都必须使用流畅自然的简体中文（专有名词可保留英文简称）。\n"
+        "2. 每条新闻的 `full_text` 必须是 280–450 字的详细中文全文报道（分成 2–3 个自然段，用 \\n\\n 分隔），"
+        "完整讲清事件经过、关键数据、各方观点与行业影响，让读者无需点开英文原站就能彻底看懂。\n"
+        "3. 必须严格输出合法 JSON，不要输出任何额外解释。"
     )
-    stage1_user = f"""今天是 {date_str}（{date_zh}）。以下是过去 24–30 小时抓取的五大板块原始新闻素材：
+    stage1_user = f"""今天是 {date_str}（{date_zh}）。以下是过去 24–30 小时抓取并补全正文的五大板块候选新闻（每条带编号 [N1]、[N2]...）：
 
 {news_context}
 
-请你完成以下任务，并以严格 JSON 格式返回：
+请你从中精选 **12–15 条** 最有价值的新闻（覆盖全部 5 个板块，每板块 2–3 条，优先选「有配图: 是」且内容扎实的新闻），并以严格 JSON 格式返回：
 1. `episode_title`：本期播客标题，格式为 `赛博豆浆油条 | {date_zh}：<20字以内今日核心看点>`。
-2. `summary_one_liner`：一句 50 字以内的核心导语，用于微信推送卡片和播客列表预览。
-3. `deep_dive_topics`：从素材中挑选最值得深度拆解的 {deep_dive_count} 个重点话题（数组，每项包含 `title`、`background`、`analysis_angles` 三个字段）。
-4. `wechat_markdown`：完整的中文图文早报 Markdown，结构清晰，适合在微信和 Apple 播客简介中阅读：
-   - 开头用简短的「今日三大核心看点」项目符号列表；
-   - 按五大板块分组（🤖 科技与 AI、💼 财经与商业、🌍 国际时政、🇨🇳 国内热点、💡 行业深度与洞察），每板块精选 3–5 条高价值新闻，每条给出 1–2 句精炼中文解读，并在末尾附上 `[原文](URL)`；
-   - 最后附「🔍 今日深度拆解预告」，简要列出上述 {deep_dive_count} 个深度话题的思考方向。
+2. `summary_one_liner`：一句 50 字以内的核心导语。
+3. `highlights`：数组，包含 3 条「今日核心看点」（每条 30–50 字，带一个合适 emoji 开头）。
+4. `deep_dive_topics`：挑选 {deep_dive_count} 个最值得深度拆解的重磅话题（数组，每项含 `title`、`background`、`analysis_angles`）。
+5. `articles`：精选的 12–15 条结构化中文新闻数组，每项必须包含：
+   - `source_id`：对应上面候选新闻的编号（例如 `"N1"`），必须准确填写，系统会据此自动绑定真实配图和来源；
+   - `title`：吸引人且准确的**中文大标题**（15–28 字）；
+   - `summary`：**重要摘要与简介**（60–110 字，2–3 句话提炼核心结论与关键信息）；
+   - `full_text`：**详细中文全文**（280–450 字，分 2–3 段，用 `\\n\\n` 分隔，将英文/中文原报道完整编译整理，细节丰富、逻辑清晰）。
 
 请严格返回如下 JSON 结构：
 {{
   "episode_title": "...",
   "summary_one_liner": "...",
+  "highlights": ["...", "...", "..."],
   "deep_dive_topics": [
     {{"title": "...", "background": "...", "analysis_angles": "..."}}
   ],
-  "wechat_markdown": "..."
+  "articles": [
+    {{
+      "source_id": "N1",
+      "title": "...",
+      "summary": "...",
+      "full_text": "第一段...\\n\\n第二段...\\n\\n第三段..."
+    }}
+  ]
 }}
 """
-    logger.info("阶段一：正在调用 LLM 生成选题策划与图文早报...")
-    stage1_raw = client.complete(stage1_system, stage1_user, max_tokens=6000)
+    logger.info("阶段一：正在调用 LLM 生成中文大标题、核心摘要与详细中文全文...")
+    stage1_raw = client.complete(stage1_system, stage1_user, max_tokens=16384)
     stage1_data = extract_json_payload(stage1_raw)
 
     episode_title = str(
@@ -261,14 +358,57 @@ def generate_episode_script(
     summary_one_liner = str(
         stage1_data.get("summary_one_liner") or "今日五大板块要闻与深度话题拆解。"
     ).strip()
-    wechat_markdown = str(stage1_data.get("wechat_markdown") or "").strip()
+    highlights = [str(x).strip() for x in (stage1_data.get("highlights") or []) if str(x).strip()]
     deep_dive_raw = stage1_data.get("deep_dive_topics") or []
     deep_dive_titles = [
         item.get("title", str(item)) if isinstance(item, dict) else str(item)
         for item in deep_dive_raw
     ]
 
+    articles: List[ArticleCard] = []
+    for idx, raw_art in enumerate(stage1_data.get("articles") or [], start=1):
+        if not isinstance(raw_art, dict):
+            continue
+        src_id = str(raw_art.get("source_id") or "").strip().upper()
+        orig = id_map.get(src_id)
+        cat_id = orig.category_id if orig else "tech_ai"
+        cat_name = CATEGORY_EMOJI_MAP.get(
+            cat_id, orig.category_name if orig else "📰 今日要闻"
+        )
+        title = str(raw_art.get("title") or (orig.title if orig else "")).strip()
+        summary = str(raw_art.get("summary") or (orig.summary if orig else "")).strip()
+        full_text = str(raw_art.get("full_text") or summary).strip()
+        if not title:
+            continue
+        articles.append(
+            ArticleCard(
+                article_id=f"art-{idx}",
+                category_id=cat_id,
+                category_name=cat_name,
+                title=title,
+                summary=summary,
+                full_text=full_text,
+                image_url=orig.image_url if orig else "",
+                source=orig.source if orig else "综合编译",
+                source_url=orig.url if orig else "",
+            )
+        )
+
+    base = site_base_url.rstrip("/")
+    episode_page_url = f"{base}/episodes/{date_str}.html" if base else ""
+    wechat_markdown = render_briefing_markdown(
+        highlights=highlights,
+        articles=articles,
+        deep_dive_titles=deep_dive_titles,
+        episode_page_url=episode_page_url,
+    )
+
     # ---------- 阶段二：15–20 分钟双人对话播客逐字稿 ----------
+    articles_brief_for_podcast = "\n\n".join(
+        f"【{art.category_name}】{art.title}\n摘要：{art.summary}\n详情：{art.full_text}"
+        for art in articles
+    )
+
     stage2_system = (
         f"你是播客《赛博豆浆油条》的金牌双人播客编剧。两位固定主播分别是：\n"
         f"- host_a（{host_a['name']}）：{host_a['role']}\n"
@@ -286,8 +426,8 @@ def generate_episode_script(
 【固定第一句开场白（必须原封不动由 host_a 说出）】
 {opening_greeting}
 
-【今日图文早报内容】
-{wechat_markdown}
+【今日精选新闻详情】
+{articles_brief_for_podcast}
 
 【今日 {deep_dive_count} 个深度拆解话题】
 {json.dumps(deep_dive_raw, ensure_ascii=False, indent=2)}
@@ -307,7 +447,7 @@ def generate_episode_script(
 ]
 """
     logger.info("阶段二：正在调用 LLM 生成 15–20 分钟双人对话播客逐字稿...")
-    stage2_raw = client.complete(stage2_system, stage2_user, max_tokens=8192)
+    stage2_raw = client.complete(stage2_system, stage2_user, max_tokens=12000)
     stage2_data = extract_json_payload(stage2_raw)
     if isinstance(stage2_data, dict):
         stage2_data = stage2_data.get("dialogue") or stage2_data.get("script") or []
@@ -330,12 +470,15 @@ def generate_episode_script(
         date_str=date_str,
         episode_title=episode_title,
         summary_one_liner=summary_one_liner,
+        highlights=highlights,
+        articles=articles,
         wechat_markdown=wechat_markdown,
         deep_dive_topics=deep_dive_titles,
         dialogue=final_dialogue,
     )
     logger.info(
-        "播客逐字稿生成完成：共 %d 轮对话，总计 %d 字",
+        "撰稿完成：精选 %d 篇中文图文报道（含全文），播客共 %d 轮对话（%d 字）",
+        len(episode.articles),
         len(episode.dialogue),
         episode.total_chars,
     )
