@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赛博豆浆油条</title>
+  <link rel="alternate" type="application/rss+xml" title="赛博豆浆油条" href="feed.xml" />
+  <style>
+:root {
+  --bg: #0f1117;
+  --card: #171a24;
+  --text: #eceff4;
+  --muted: #9aa4b2;
+  --accent: #f59e0b;
+  --border: #262b3a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+.container { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.header {
+  display: flex; gap: 18px; align-items: center;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px; margin-bottom: 24px;
+}
+.cover { width: 96px; height: 96px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+.title { margin: 0 0 6px; font-size: 1.45rem; }
+.subtitle { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
+.rss-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn {
+  display: inline-block; background: var(--accent); color: #111827;
+  font-weight: 600; font-size: 0.85rem; padding: 6px 12px; border-radius: 8px;
+  border: none; cursor: pointer;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+}
+.meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 8px; }
+audio { width: 100%; margin: 10px 0 4px; }
+.article h1, .article h2, .article h3 { color: #fde68a; margin-top: 1.4em; }
+.article ul { padding-left: 20px; }
+.article li { margin-bottom: 8px; }
+.back-link { display: inline-block; margin-bottom: 16px; font-size: 0.9rem; }
+@media (max-width: 520px) {
+  .header { flex-direction: column; align-items: flex-start; }
+  .cover { width: 84px; height: 84px; }
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img class="cover" src="cover.jpg" alt="赛博豆浆油条" />
+      <div>
+        <h1 class="title">赛博豆浆油条</h1>
+        <p class="subtitle">每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</p>
+        <div class="rss-bar">
+          <a class="btn" href="feed.xml">📡 查看 RSS 订阅源</a>
+          <button class="btn" style="background:#262b3a;color:#eceff4;" onclick="copyRss()">📋 复制 Apple 播客链接</button>
+        </div>
+      </div>
+    </header>
+    <div class="card">
+      <div class="meta">🔥 最新一期 · 2026-12-12 · 时长 10 分 52 秒</div>
+      <h2 style="margin: 0 0 6px; font-size: 1.15rem;">
+        <a href="episodes/2026-12-12.html">赛博豆浆油条 | 12月12日：塞尔维亚军工厂巨爆与大模型一键生成游戏</a>
+      </h2>
+      <p style="margin: 0 0 10px; color: var(--muted); font-size: 0.92rem;">今日看点：塞尔维亚军工厂发生超大规模爆炸波及多名中国公民；AI 迈入一键 15 分钟生成游戏新阶段；全球网络安全与数据泄露事件频发。</p>
+      <audio controls preload="none" src="episodes/2026-12-12.mp3"></audio>
+      <div style="margin-top: 8px; font-size: 0.88rem;">
+        <a href="episodes/2026-12-12.html">阅读完整图文早报 →</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    function copyRss() {
+      const url = "https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml".startsWith("http")
+        ? "https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml"
+        : new URL("feed.xml", window.location.href).href;
+      navigator.clipboard.writeText(url).then(() => alert("已复制 RSS 链接，打开 iPhone 播客 App → 资料库 → 通过 URL 关注节目 即可订阅！"));
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>赛博豆浆油条</title>
+    <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/</link>
+    <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-cn</language>
+    <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
+    <lastBuildDate>Sat, 12 Dec 2026 12:09:35 +0000</lastBuildDate>
+    <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
+    <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
+    <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>阿乐 &amp; AI 晨间编辑部</itunes:name>
+      <itunes:email>podcast@example.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    <image>
+      <url>https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg</url>
+      <title>赛博豆浆油条</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Daily News" />
+    </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月12日：塞尔维亚军工厂巨爆与大模型一键生成游戏</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 12:09:35 +0000</pubDate>
+      <description><![CDATA[今日看点：塞尔维亚军工厂发生超大规模爆炸波及多名中国公民；AI 迈入一键 15 分钟生成游戏新阶段；全球网络安全与数据泄露事件频发。]]></description>
+      <itunes:summary>今日看点：塞尔维亚军工厂发生超大规模爆炸波及多名中国公民；AI 迈入一键 15 分钟生成游戏新阶段；全球网络安全与数据泄露事件频发。</itunes:summary>
+      <content:encoded><![CDATA[<h1>赛博豆浆油条 | 晨间新闻速递</h1>
+<p>各位听友早上好！今天是 2026年12月12日，星期六。一杯豆浆，一根油条，带你快速消化过去 24 小时全球科技、商业与时政大事件。</p>
+<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>💥 <strong>塞尔维亚军工厂发生毁灭性爆炸</strong>：超千人受伤，波及 14 名中国公民，当地正排查破坏可能。</li>
+<li>🎮 <strong>AI 游戏创作迎来质变</strong>：Astra 6.3 实现 15 分钟单次提示词一键生成全功能 procedural 游戏。</li>
+<li>🔒 <strong>全球数据安全拉响警报</strong>：多位科技巨头与政要护照数据泄露，欧洲多家航司遭遇黑客袭击。</li>
+</ul>
+<hr />
+<h2>🤖 科技与 AI 动态</h2>
+<ul>
+<li><strong>AI 电影遭遇“低成本困境”</strong>：The Verge 评论指出，今年的大制作 AI 电影多为好莱坞大片的拙劣模仿，缺乏前代独立低成本作品的独特人类灵性。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">原文</a></li>
+<li><strong>Astra 6.3 开启 15 分钟一键游戏时代</strong>：开发者实测仅需高推理努力和单次提示词，无需预制素材，即可在 15 分钟内生成无依赖的 2D 像素风过程生成游戏。 <a href="https://news.ycombinator.com/item?id=50864361">原文</a></li>
+<li><strong>Google SynthID 升级支持 C2PA 元数据</strong>：Google 旗下 AI 水印检测工具现可同时识别 C2PA 内容凭证，更精准追踪 AI 生成或编辑的多媒体内容。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">原文</a></li>
+<li><strong>Zoox 联合创始人推出变形配送机器人</strong>：Hyprlabs 旨在通过独特的商业模式彻底消除消费者的配送费用。 <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">原文</a></li>
+<li><strong>Switch 2 存储卡选购指南</strong>：分析指出 Switch 2 所采用的 microSD Express 卡性能显著提升，购买时追求性价比即可。 <a href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy">原文</a></li>
+</ul>
+<h2>💼 财经与商业</h2>
+<ul>
+<li><strong>科技巨头护照数据遭黑客曝光</strong>：美研究人员发现边境网络安全漏洞，导致 Sam Altman、Bill Gates 及英国王室等高管政要的生物识别与行程数据泄露。 <a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html">原文</a></li>
+<li><strong>二手车拍卖巨头 Manheim 无惧竞争</strong>：面对 Carvana 等新势力，美国最大二手车拍卖网络正通过重金投资巩固其年流通超千万辆的行业地位。 <a href="https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html">原文</a></li>
+<li><strong>热门电影门票转售价格飙升</strong>：伴随《Avengers: Doomsday》与《Dune: Part Three》上映临近，黄牛票及转售平台上演“天价”抢座潮。 <a href="https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html">原文</a></li>
+<li><strong>网络安全人才荒加剧</strong>：密集爆发的网络攻击迫使华盛顿拉响警报，各大企业正疯狂进行员工调岗与高薪抢人。 <a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html">原文</a></li>
+</ul>
+<h2>🌍 国际时政与全球要闻</h2>
+<ul>
+<li><strong>塞尔维亚军工厂发生剧烈爆炸</strong>：贝尔格莱德郊区工厂大爆炸已造成超千人受伤及未知人员伤亡，当地官员正调查是否涉嫌“破坏”。 <a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">原文</a></li>
+<li><strong>瑞安航空（Ryanair）与 Jet2 遭遇数据泄露</strong>：近 58 万名乘客的有限个人数据在黑客袭击中受影响，欧洲航空业信息安全再受审视。 <a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">原文</a></li>
+<li><strong>澳大利亚全境发布热浪预警</strong>：盛夏第二轮极端热浪席卷全澳，多州最高气温直逼 40℃ 且短期内难以缓解。 <a href="https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt">原文</a></li>
+<li><strong>法国政坛黑马崛起</strong>：戛纳右翼市长 David Lisnard 以自由市场激进派姿态在总统民调中急速上升，被称为法国政坛的“米莱”。 <a href="https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen">原文</a></li>
+</ul>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<ul>
+<li><strong>14名中国公民在塞尔维亚爆炸中受伤</strong>：中国驻塞尔维亚大使馆证实，有 14 名中国公民因军工厂爆炸事故受波及留院治疗，使馆已启动应急机制。 <a href="https://www.chinanews.com.cn/hr/2026/12-12/10747551.shtml">原文</a></li>
+<li><strong>广东外贸总量突破 10 万亿元</strong>：前 11 个月广东货物贸易进出口增长 25.7%，成为全国首个跨越 10 万亿大关的省份。 <a href="https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml">原文</a></li>
+<li><strong>云南花卉产业标准化升级</strong>：通过自主育种与统一分级竞价，云花正加速通过全国统一大市场走向国际。 <a href="https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml">原文</a></li>
+<li><strong>演唱会搬进电影院</strong>：王俊凯首部个人演唱会电影《“当·潮汐漫溢”》上映，为难以抢到实体票的粉丝提供全新观影体验。 <a href="https://www.chinanews.com.cn/cul/2026/12-12/10747538.shtml">原文</a></li>
+</ul>
+<h2>💡 行业深度与洞察</h2>
+<ul>
+<li><strong>具身智能的“身份焦虑”</strong>：钛媒体盘点鹿明机器人等企业的数亿融资，剖析具身智能硬件厂商在“数据与整机”两端的博弈。 <a href="https://www.tmtpost.com/8238148.html">原文</a></li>
+<li><strong>腾讯与字节的流量音乐博弈</strong>：腾讯系 MAU 虽出现变动，但字节正通过更强变现逻辑切入音乐与流量生态。 <a href="https://www.tmtpost.com/8237989.html">原文</a></li>
+<li><strong>固态变压器（SST）赛道升温</strong>：中科海奥拿下 IGBT 均压专利，揭示新型电力基建背后的核心技术争夺战。 <a href="https://www.tmtpost.com/8238170.html">原文</a></li>
+</ul>
+<hr />
+<h2>🔍 今日深度拆解预告</h2>
+<p>在今天的节目中，我们将重点深度剖析以下三个话题：<br />
+1. <strong>塞尔维亚军工厂大爆炸</strong>：梳理事件对海外公民安全及欧洲地缘工业安全的深远影响。<br />
+2. <strong>Astra 6.3 与 AI 游戏革命</strong>：探讨一键 15 分钟生成游戏的技术边界与未来独立游戏开发范式的改变。<br />
+3. <strong>全球网络安全失守潮</strong>：从政要护照泄露到航司数据被盗，解析数字时代企业底线防线的严峻挑战。</p>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.mp3" length="7826938" type="audio/mpeg" />
+      <itunes:duration>00:10:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    </item>
+  </channel>
+</rss>
