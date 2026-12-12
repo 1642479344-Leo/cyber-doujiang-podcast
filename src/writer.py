@@ -7,6 +7,7 @@ import json
 import logging
 import os
 import re
+import time
 from dataclasses import asdict, dataclass
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -148,35 +149,58 @@ class LLMClient:
         logger.info("已初始化 LLM 客户端: provider=%s, model=%s", self.provider, self.model)
 
     def complete(self, system_prompt: str, user_prompt: str, max_tokens: int = 8192) -> str:
-        if self.provider == "gemini":
-            from google import genai  # type: ignore
-            from google.genai import types  # type: ignore
+        max_attempts = 4
+        last_err: Optional[Exception] = None
+        for attempt in range(1, max_attempts + 1):
+            try:
+                if self.provider == "gemini":
+                    from google import genai  # type: ignore
+                    from google.genai import types  # type: ignore
 
-            client = genai.Client(api_key=self.api_key)
-            response = client.models.generate_content(
-                model=self.model,
-                contents=user_prompt,
-                config=types.GenerateContentConfig(
-                    system_instruction=system_prompt,
+                    client = genai.Client(api_key=self.api_key)
+                    response = client.models.generate_content(
+                        model=self.model,
+                        contents=user_prompt,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_prompt,
+                            temperature=0.5,
+                            max_output_tokens=max_tokens,
+                        ),
+                    )
+                    return response.text or ""
+
+                from openai import OpenAI  # type: ignore
+
+                client = OpenAI(api_key=self.api_key, base_url=self.base_url)
+                response = client.chat.completions.create(
+                    model=self.model,
+                    messages=[
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt},
+                    ],
                     temperature=0.5,
-                    max_output_tokens=max_tokens,
-                ),
-            )
-            return response.text or ""
-
-        from openai import OpenAI  # type: ignore
-
-        client = OpenAI(api_key=self.api_key, base_url=self.base_url)
-        response = client.chat.completions.create(
-            model=self.model,
-            messages=[
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-            temperature=0.5,
-            max_tokens=max_tokens,
-        )
-        return response.choices[0].message.content or ""
+                    max_tokens=max_tokens,
+                )
+                return response.choices[0].message.content or ""
+            except Exception as exc:  # noqa: BLE001
+                last_err = exc
+                err_str = str(exc)
+                is_transient = any(
+                    code in err_str
+                    for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED", "timeout", "Timeout", "500")
+                )
+                if not is_transient or attempt == max_attempts:
+                    raise
+                wait_sec = 12 * attempt
+                logger.warning(
+                    "LLM 接口临时繁忙 (第 %d/%d 次，%ds 后自动重试): %s",
+                    attempt,
+                    max_attempts,
+                    wait_sec,
+                    err_str[:160],
+                )
+                time.sleep(wait_sec)
+        raise RuntimeError(f"LLM 调用重试失败: {last_err}")
 
 
 def _prepare_indexed_candidates(
