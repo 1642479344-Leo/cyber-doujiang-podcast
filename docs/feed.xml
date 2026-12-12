@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Sat, 12 Dec 2026 13:08:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:27:05 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,83 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月13日：塞尔维亚工厂爆炸及全球AI密码学震撼</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-13</guid>
+      <pubDate>Sat, 12 Dec 2026 23:27:05 +0000</pubDate>
+      <description><![CDATA[今日聚焦塞尔维亚军工厂重大爆炸事故、美国短期拨款法案化解停摆危机，以及AI密码学突破引发的全球安全大考与商业变革。]]></description>
+      <itunes:summary>今日聚焦塞尔维亚军工厂重大爆炸事故、美国短期拨款法案化解停摆危机，以及AI密码学突破引发的全球安全大考与商业变革。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🔥 塞尔维亚一处军用炸药厂发生毁灭性连环爆炸，造成重大人员伤亡，多家中资企业受波及但员工均无生命危险。</li>
+<li>💼 美国国会参众两院险险压哨通过短期拨款法案，总统特朗普正式签字，成功避免联邦政府陷入停摆危机。</li>
+<li>🤖 人工智能巨头与安全机构集体拉响警报，AI在密码学领域的深度推演逼迫全球基础设施加速向后量子密码迁移。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>RISC-V芯片化身独立个人电脑，BMDS系统让微型板卡重回DOS时代</h3>
+<p><img alt="RISC-V芯片化身独立个人电脑，BMDS系统让微型板卡重回DOS时代" src="https://repository-images.githubusercontent.com/1442447669/010028b1-5f2f-4967-8586-86163253af90" /><br />
+BMDS系统成功将Olimex ESP32-P4-PC开发板转化为一台独立的个人电脑，采用类似DOS的轻量级单用户架构，为嵌入式开发带来全新体验。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-1">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h2>💼 财经与商业</h2>
+<h3>特朗普正式签署短期拨款法案，险险避开美国联邦政府新一轮停摆</h3>
+<p><img alt="特朗普正式签署短期拨款法案，险险避开美国联邦政府新一轮停摆" src="https://image.cnbcfm.com/api/v1/image/108569777-17971110062026-12-12t181919z_1283203606_rc2h6pa0bxjd_rtrmadp_0_usa-trump.jpeg?v=1797111519&amp;w=1920&amp;h=1080" /><br />
+美国总统特朗普于周六签署了一项临时拨款法案，成功为大部分联邦机构提供资金至明年3月19日，化解了2026年的又一场政府停摆危机。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-2">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>应对严峻网络攻击，美国社保局紧急切断各州失业保险电脑连接</h3>
+<p><img alt="应对严峻网络攻击，美国社保局紧急切断各州失业保险电脑连接" src="https://image.cnbcfm.com/api/v1/image/108121670-1743011830638-gettyimages-2206442950-AFP_37YL6KE.jpeg?v=1744220698&amp;w=1920&amp;h=1080" /><br />
+美国社会保障局（SSA）宣布临时暂停与各州失业保险计划的计算机连接，以防范近期持续升级的大规模网络攻击外溢。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-3">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>特朗普G20峰会日程确定：预计签署越南贸易协议并会晤中国领导人</h3>
+<p><img alt="特朗普G20峰会日程确定：预计签署越南贸易协议并会晤中国领导人" src="https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&amp;w=1920&amp;h=1080" /><br />
+美国总统特朗普将在佛罗里达举行的G20峰会上主持多边讨论，预计与越南签署贸易协议，并将于周二晚间与中国领导人举行会晤。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>塞尔维亚军工厂突发毁灭性连环爆炸：造成11人死亡超1700人受伤</h3>
+<p><img alt="塞尔维亚军工厂突发毁灭性连环爆炸：造成11人死亡超1700人受伤" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg" /><br />
+塞尔维亚贝尔格莱德郊区一处军用炸药厂发生剧烈连环爆炸，已导致11人丧生、近1800人受伤，塞政府宣布全国哀悼三天并严查事故原因。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-5">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>惊魂夜回忆：塞尔维亚爆炸幸存者讲述家中窗碎血流的恐怖瞬间</h3>
+<p><img alt="惊魂夜回忆：塞尔维亚爆炸幸存者讲述家中窗碎血流的恐怖瞬间" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg" /><br />
+塞尔维亚炸药厂爆炸幸存者向媒体讲述了他们在睡梦中被剧烈冲击波惊醒的恐怖经历，多名居民受伤且房屋损毁严重无法居住。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-6">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>比利时预算谈判陷入长期僵局，首相德韦弗宣布辞职并留任看守</h3>
+<p><img alt="比利时预算谈判陷入长期僵局，首相德韦弗宣布辞职并留任看守" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg" /><br />
+由于五党联合政府在国家预算案上长期无法达成一致，比利时首相巴特·德韦弗正式宣布辞职，国王已同意其担任看守内阁首脑。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>中国驻塞尔维亚使馆证实：军工厂爆炸波及两家中企，20余名员工无生命危险</h3>
+<p>中国驻塞尔维亚大使馆发布安全提醒，证实贝尔格莱德郊区军工厂爆炸波及两家中资企业，20余名受伤中国员工均已得到妥善救治且无生命危险。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-8">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>斩获数亿元A+轮融资，鹿明机器人如何切入具身智能数据工厂赛道</h3>
+<p><img alt="斩获数亿元A+轮融资，鹿明机器人如何切入具身智能数据工厂赛道" src="https://images.tmtpost.com/uploads/images/2026/12/2487fd97dce2b2de418be445e78785f5_1797070045.jpg" /><br />
+成立不足两年半的鹿明机器人逆势完成数亿元A+轮融资，通过主打“具身智能数据工厂”和降低数据采集成本，成为资本市场的逆行者。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-9">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>固态变压器赛道迎来百家争鸣，中科海奥斩获IGBT均压专利剑指核心痛点</h3>
+<p><img alt="固态变压器赛道迎来百家争鸣，中科海奥斩获IGBT均压专利剑指核心痛点" src="https://images.tmtpost.com/uploads/images/2026/12/9310b7b3c8b49363775b0c3e3dc2d263_1797070023.jpg" /><br />
+固态变压器（SST）赛道在数据中心800V架构驱动下半年内涌现近百家玩家，中科海奥最新斩获IGBT动态均压专利，加速攻克工程可靠性难关。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-10">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>AI逼近密码学底线引发全球惊魂：从加密资产崩盘到基建全面升级后量子密码</h3>
+<p><img alt="AI逼近密码学底线引发全球惊魂：从加密资产崩盘到基建全面升级后量子密码" src="https://images.tmtpost.com/uploads/images/2026/12/3cb75fc5583b911070e99b9dc939f622_1797070021.jpg" /><br />
+Anthropic利用AI攻破格密码学引发密码安全恐慌，美欧三大安全机构与苹果谷歌等九大巨头罕见联手，强力敦促全球基础设施迁移至后量子密码标准。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-11">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>腾讯音乐MAU一年大跌7000万，字节跳动如何用免费模式偷家音乐江湖</h3>
+<p><img alt="腾讯音乐MAU一年大跌7000万，字节跳动如何用免费模式偷家音乐江湖" src="https://images.tmtpost.com/uploads/images/2026/12/45275ba609d1b68d9b7e0c777261891c_1797069318.jpg" /><br />
+易观千帆数据显示腾讯系音乐App月活一年内大幅下滑近7000万，而字节跳动旗下的汽水与番茄音乐凭借免费与推荐流模式在下沉市场实现爆发式增长。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.html#art-12">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>塞尔维亚军工厂连环爆炸与中企员工安全应急</li>
+<li>AI逼近密码学底线：全球网络安全迎来“换锁”大考</li>
+<li>具身智能数据淘金热：鹿明机器人“逆行”融资与行业分化</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-13.mp3" length="9002441" type="audio/mpeg" />
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月12日：AI密码防线告急与科技巨头全球博弈</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html</link>
