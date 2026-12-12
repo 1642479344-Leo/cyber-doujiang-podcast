@@ -104,18 +104,22 @@ class LLMClient:
         if forced_provider == "deepseek" or (not forced_provider and deepseek_key):
             self.provider = "openai_compatible"
             self.api_key = deepseek_key or openai_key
-            self.base_url = os.getenv("OPENAI_BASE_URL", "https://api.deepseek.com")
-            self.model = os.getenv("LLM_MODEL", "deepseek-chat")
+            self.base_url = (
+                os.getenv("OPENAI_BASE_URL", "").strip() or "https://api.deepseek.com"
+            )
+            self.model = os.getenv("LLM_MODEL", "").strip() or "deepseek-chat"
         elif forced_provider == "openai" or (not forced_provider and openai_key):
             self.provider = "openai_compatible"
             self.api_key = openai_key
-            self.base_url = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")
-            self.model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+            self.base_url = (
+                os.getenv("OPENAI_BASE_URL", "").strip() or "https://api.openai.com/v1"
+            )
+            self.model = os.getenv("LLM_MODEL", "").strip() or "gpt-4o-mini"
         elif forced_provider == "gemini" or gemini_key:
             self.provider = "gemini"
             self.api_key = gemini_key
             self.base_url = ""
-            self.model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
+            self.model = os.getenv("LLM_MODEL", "").strip() or "gemini-2.5-flash"
         else:
             raise RuntimeError(
                 "未检测到可用 LLM API Key，请配置 GEMINI_API_KEY、DEEPSEEK_API_KEY 或 OPENAI_API_KEY。"
