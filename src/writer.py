@@ -119,7 +119,7 @@ class LLMClient:
             self.provider = "gemini"
             self.api_key = gemini_key
             self.base_url = ""
-            self.model = os.getenv("LLM_MODEL", "").strip() or "gemini-2.5-flash"
+            self.model = os.getenv("LLM_MODEL", "").strip() or "gemini-3.5-flash-lite"
         else:
             raise RuntimeError(
                 "未检测到可用 LLM API Key，请配置 GEMINI_API_KEY、DEEPSEEK_API_KEY 或 OPENAI_API_KEY。"
