@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>赛博豆浆油条 | 12月12日：塞尔维亚军工厂巨爆与大模型一键生成游戏 - 赛博豆浆油条</title>
+  <title>赛博豆浆油条 | 12月12日：AI密码危机引发全球惊魂与具身智能数据淘金热 - 赛博豆浆油条</title>
   <style>
 :root {
   --bg: #0f1117;
   --card: #171a24;
+  --card-inner: #1d2230;
   --text: #eceff4;
   --muted: #9aa4b2;
   --accent: #f59e0b;
@@ -19,18 +20,18 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
   background: var(--bg);
   color: var(--text);
-  line-height: 1.7;
+  line-height: 1.75;
 }
-.container { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+.container { max-width: 760px; margin: 0 auto; padding: 20px 14px 72px; }
 a { color: #fbbf24; text-decoration: none; }
 a:hover { text-decoration: underline; }
 .header {
   display: flex; gap: 18px; align-items: center;
   background: var(--card); border: 1px solid var(--border);
-  border-radius: 16px; padding: 18px; margin-bottom: 24px;
+  border-radius: 16px; padding: 18px; margin-bottom: 22px;
 }
-.cover { width: 96px; height: 96px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
-.title { margin: 0 0 6px; font-size: 1.45rem; }
+.cover { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }
+.title { margin: 0 0 6px; font-size: 1.4rem; }
 .subtitle { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
 .rss-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .btn {
@@ -42,78 +43,305 @@ a:hover { text-decoration: underline; }
   background: var(--card); border: 1px solid var(--border);
   border-radius: 14px; padding: 18px; margin-bottom: 16px;
 }
-.meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 8px; }
-audio { width: 100%; margin: 10px 0 4px; }
-.article h1, .article h2, .article h3 { color: #fde68a; margin-top: 1.4em; }
-.article ul { padding-left: 20px; }
-.article li { margin-bottom: 8px; }
-.back-link { display: inline-block; margin-bottom: 16px; font-size: 0.9rem; }
+.sticky-player {
+  position: sticky; top: 8px; z-index: 20;
+  background: rgba(23, 26, 36, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 14px; padding: 14px 16px; margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.meta { color: var(--muted); font-size: 0.84rem; margin-bottom: 6px; }
+audio { width: 100%; margin: 8px 0 2px; height: 38px; }
+.section-heading {
+  margin: 26px 0 12px; font-size: 1.15rem; color: #fde68a;
+  display: flex; align-items: center; gap: 8px;
+}
+.news-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 18px; margin-bottom: 16px;
+  scroll-margin-top: 120px;
+}
+.news-title {
+  margin: 0 0 10px; font-size: 1.18rem; line-height: 1.45; color: #ffffff;
+}
+.news-img {
+  width: 100%; max-height: 320px; object-fit: cover;
+  border-radius: 10px; margin: 4px 0 12px; display: block;
+  background: #11141c;
+}
+.news-summary {
+  margin: 0 0 12px; color: #d5dbe5; font-size: 0.96rem;
+}
+.full-article {
+  background: var(--card-inner);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+.full-article summary {
+  cursor: pointer; font-weight: 600; color: #fbbf24;
+  font-size: 0.92rem; list-style: none; display: flex; align-items: center; justify-content: space-between;
+}
+.full-article summary::-webkit-details-marker { display: none; }
+.full-article[open] summary { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.full-body p { margin: 0 0 12px; font-size: 0.95rem; color: #e5e9f0; }
+.full-body p:last-child { margin-bottom: 0; }
+.source-foot {
+  margin-top: 10px; font-size: 0.8rem; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.highlights ul { margin: 8px 0 0; padding-left: 20px; }
+.highlights li { margin-bottom: 6px; color: #e5e9f0; }
+.back-link { display: inline-block; margin-bottom: 14px; font-size: 0.9rem; }
 @media (max-width: 520px) {
   .header { flex-direction: column; align-items: flex-start; }
-  .cover { width: 84px; height: 84px; }
+  .cover { width: 82px; height: 82px; }
 }
 </style>
 </head>
 <body>
   <div class="container">
     <a class="back-link" href="../index.html">← 返回《赛博豆浆油条》全部早报</a>
-    <div class="card">
-      <div class="meta">2026-12-12 · 时长 10 分 52 秒</div>
-      <h1 style="margin: 0 0 10px; font-size: 1.35rem;">赛博豆浆油条 | 12月12日：塞尔维亚军工厂巨爆与大模型一键生成游戏</h1>
+    <div class="sticky-player">
+      <div class="meta">🎧 2026-12-12 · 双人深度播客 · 时长 12 分 54 秒</div>
+      <h1 style="margin: 0 0 6px; font-size: 1.18rem;">赛博豆浆油条 | 12月12日：AI密码危机引发全球惊魂与具身智能数据淘金热</h1>
       <audio controls preload="metadata" src="2026-12-12.mp3"></audio>
     </div>
-    <article class="card article">
-      <h1>赛博豆浆油条 | 晨间新闻速递</h1>
-<p>各位听友早上好！今天是 2026年12月12日，星期六。一杯豆浆，一根油条，带你快速消化过去 24 小时全球科技、商业与时政大事件。</p>
-<h2>📋 今日三大核心看点</h2>
-<ul>
-<li>💥 <strong>塞尔维亚军工厂发生毁灭性爆炸</strong>：超千人受伤，波及 14 名中国公民，当地正排查破坏可能。</li>
-<li>🎮 <strong>AI 游戏创作迎来质变</strong>：Astra 6.3 实现 15 分钟单次提示词一键生成全功能 procedural 游戏。</li>
-<li>🔒 <strong>全球数据安全拉响警报</strong>：多位科技巨头与政要护照数据泄露，欧洲多家航司遭遇黑客袭击。</li>
-</ul>
-<hr />
-<h2>🤖 科技与 AI 动态</h2>
-<ul>
-<li><strong>AI 电影遭遇“低成本困境”</strong>：The Verge 评论指出，今年的大制作 AI 电影多为好莱坞大片的拙劣模仿，缺乏前代独立低成本作品的独特人类灵性。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">原文</a></li>
-<li><strong>Astra 6.3 开启 15 分钟一键游戏时代</strong>：开发者实测仅需高推理努力和单次提示词，无需预制素材，即可在 15 分钟内生成无依赖的 2D 像素风过程生成游戏。 <a href="https://news.ycombinator.com/item?id=50864361">原文</a></li>
-<li><strong>Google SynthID 升级支持 C2PA 元数据</strong>：Google 旗下 AI 水印检测工具现可同时识别 C2PA 内容凭证，更精准追踪 AI 生成或编辑的多媒体内容。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">原文</a></li>
-<li><strong>Zoox 联合创始人推出变形配送机器人</strong>：Hyprlabs 旨在通过独特的商业模式彻底消除消费者的配送费用。 <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">原文</a></li>
-<li><strong>Switch 2 存储卡选购指南</strong>：分析指出 Switch 2 所采用的 microSD Express 卡性能显著提升，购买时追求性价比即可。 <a href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy">原文</a></li>
-</ul>
-<h2>💼 财经与商业</h2>
-<ul>
-<li><strong>科技巨头护照数据遭黑客曝光</strong>：美研究人员发现边境网络安全漏洞，导致 Sam Altman、Bill Gates 及英国王室等高管政要的生物识别与行程数据泄露。 <a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html">原文</a></li>
-<li><strong>二手车拍卖巨头 Manheim 无惧竞争</strong>：面对 Carvana 等新势力，美国最大二手车拍卖网络正通过重金投资巩固其年流通超千万辆的行业地位。 <a href="https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html">原文</a></li>
-<li><strong>热门电影门票转售价格飙升</strong>：伴随《Avengers: Doomsday》与《Dune: Part Three》上映临近，黄牛票及转售平台上演“天价”抢座潮。 <a href="https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html">原文</a></li>
-<li><strong>网络安全人才荒加剧</strong>：密集爆发的网络攻击迫使华盛顿拉响警报，各大企业正疯狂进行员工调岗与高薪抢人。 <a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html">原文</a></li>
-</ul>
-<h2>🌍 国际时政与全球要闻</h2>
-<ul>
-<li><strong>塞尔维亚军工厂发生剧烈爆炸</strong>：贝尔格莱德郊区工厂大爆炸已造成超千人受伤及未知人员伤亡，当地官员正调查是否涉嫌“破坏”。 <a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">原文</a></li>
-<li><strong>瑞安航空（Ryanair）与 Jet2 遭遇数据泄露</strong>：近 58 万名乘客的有限个人数据在黑客袭击中受影响，欧洲航空业信息安全再受审视。 <a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">原文</a></li>
-<li><strong>澳大利亚全境发布热浪预警</strong>：盛夏第二轮极端热浪席卷全澳，多州最高气温直逼 40℃ 且短期内难以缓解。 <a href="https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt">原文</a></li>
-<li><strong>法国政坛黑马崛起</strong>：戛纳右翼市长 David Lisnard 以自由市场激进派姿态在总统民调中急速上升，被称为法国政坛的“米莱”。 <a href="https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen">原文</a></li>
-</ul>
-<h2>🇨🇳 国内热点与社会民生</h2>
-<ul>
-<li><strong>14名中国公民在塞尔维亚爆炸中受伤</strong>：中国驻塞尔维亚大使馆证实，有 14 名中国公民因军工厂爆炸事故受波及留院治疗，使馆已启动应急机制。 <a href="https://www.chinanews.com.cn/hr/2026/12-12/10747551.shtml">原文</a></li>
-<li><strong>广东外贸总量突破 10 万亿元</strong>：前 11 个月广东货物贸易进出口增长 25.7%，成为全国首个跨越 10 万亿大关的省份。 <a href="https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml">原文</a></li>
-<li><strong>云南花卉产业标准化升级</strong>：通过自主育种与统一分级竞价，云花正加速通过全国统一大市场走向国际。 <a href="https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml">原文</a></li>
-<li><strong>演唱会搬进电影院</strong>：王俊凯首部个人演唱会电影《“当·潮汐漫溢”》上映，为难以抢到实体票的粉丝提供全新观影体验。 <a href="https://www.chinanews.com.cn/cul/2026/12-12/10747538.shtml">原文</a></li>
-</ul>
-<h2>💡 行业深度与洞察</h2>
-<ul>
-<li><strong>具身智能的“身份焦虑”</strong>：钛媒体盘点鹿明机器人等企业的数亿融资，剖析具身智能硬件厂商在“数据与整机”两端的博弈。 <a href="https://www.tmtpost.com/8238148.html">原文</a></li>
-<li><strong>腾讯与字节的流量音乐博弈</strong>：腾讯系 MAU 虽出现变动，但字节正通过更强变现逻辑切入音乐与流量生态。 <a href="https://www.tmtpost.com/8237989.html">原文</a></li>
-<li><strong>固态变压器（SST）赛道升温</strong>：中科海奥拿下 IGBT 均压专利，揭示新型电力基建背后的核心技术争夺战。 <a href="https://www.tmtpost.com/8238170.html">原文</a></li>
-</ul>
-<hr />
-<h2>🔍 今日深度拆解预告</h2>
-<p>在今天的节目中，我们将重点深度剖析以下三个话题：<br />
-1. <strong>塞尔维亚军工厂大爆炸</strong>：梳理事件对海外公民安全及欧洲地缘工业安全的深远影响。<br />
-2. <strong>Astra 6.3 与 AI 游戏革命</strong>：探讨一键 15 分钟生成游戏的技术边界与未来独立游戏开发范式的改变。<br />
-3. <strong>全球网络安全失守潮</strong>：从政要护照泄露到航司数据被盗，解析数字时代企业底线防线的严峻挑战。</p>
+    <section class="card highlights">
+      <h2 style="margin:0;font-size:1.08rem;color:#fde68a;">📋 今日核心看点</h2>
+      <ul><li>🤖 前沿AI攻防战：Anthropic发布格密码学研究成果震撼业界，引发全球网络巨头紧急转向后量子密码迁移。</li><li>💼 边境数据黑洞：安全研究员揭露多国边境系统漏洞，包括山姆·奥特曼和比尔·盖茨在内的政商名流护照数据遭曝光。</li><li>🎵 音乐流媒体变局：腾讯音乐MAU面临字节汽水音乐与番茄音乐的强力分流，但付费订阅与ARPPU值逆势上涨。</li></ul>
+    </section>
+    <h2 class="section-heading">🤖 科技与 AI 动态</h2>
+    <article class="news-card" id="art-1">
+      <h3 class="news-title">AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂</h3>
+      <img class="news-img" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0,0,92.466247558594,94.906056078174" alt="AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">近期涌现的一系列AI生成短剧试图模仿低成本粉丝自制剧的风格，却缺乏人类业余爱好者在作品中倾注的真挚情感与草根独创性。</p>
+      <details class="full-article" data-article-id="art-1">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在今年早些时候，大多数大型AI生成的“伪大片”如《Odysseus: The Fall》大多只是好莱坞宏大叙事的苍白模仿。尽管它们制作粗糙，但观众依稀能看出创作者试图复刻专业商业影视作品的质感与野心。不过，互联网上最近兴起的一批AI视频系列，其灵感来源似乎转向了过去每隔几个月就会在网上病毒式传播的低成本、粉丝自制项目。</p><p>然而，这些较新的AI视频却偏偏缺少了那些业余致敬作品中让人津津乐道的核心魅力与草根独创性。几周前，23岁创作者Sujal Jaiswar开始发布一系列AI生成的视频短片，试图向公众展示生成式视频技术在叙事层面的新尝试，但评论区的反馈显示，算法生成的画面虽然视觉元素日益丰富，却无法真正还原人类创作者在经费拮据时流露出的真实情怀与机智幽默。</p><p>业内专家指出，生成式AI工具极大地降低了视频创作的门槛，但如何赋予纯算法生成的影像以真正打动人心的情感共鸣，依然是当前影视AI化转型中最大的痛点。当低成本不再源于人类创作者的精打细算与创意坚持，而是变成冷冰冰的提示词堆砌时，粉丝文化原有的独特温情也随之消散。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：The Verge</span>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-2">
+      <h3 class="news-title">开源开发者打造P2P去中心化无服务器纯净互联网</h3>
+      <img class="news-img" src="https://opengraph.githubassets.com/feb8496dc0d777fd017cb6c8ef27caf62b0ccb66f1bff5f8247613c099c5abf8/plainprince/pwb" alt="开源开发者打造P2P去中心化无服务器纯净互联网" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">基于Rust语言开发的PlainWeb项目实现了一个无中心服务器、原生去中心化搜索与分布式域名的点对点网络。</p>
+      <details class="full-article" data-article-id="art-2">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>近期在Hacker News上备受瞩目的开源项目PlainWeb带来了一种颠覆性的网络构想：一个没有中心服务器、没有资源池、没有重复计算的无服务器网络。该系统采用原生去中心化的搜索与可选身份识别机制，所有索引、排名、验证以及域名分配工作全部由网络自身通过节点分片共同完成。</p><p>用户不仅能够通过内置页面浏览官方的.plain网站，还能使用Rust语言驱动的工具自主发布非官方的.pwb站点，享受完全去中心化的搜索和域名注册体验。PlainWeb并没有设计内置的引导列表，为了让陌生的节点能够从公共互联网的任意角落安全接入，新加入者只需获取签名的加入描述文件（deploy/join.json）即可自动拨号连接长期运行的公共种子节点。</p><p>该网络的设计理念旨在摆脱传统互联网对中心化基础设施的深度依赖，通过点对点之间互相交换对等表以及DHT（分布式哈希表）机制来维持整个系统的自愈与运转。虽然目前添加新的种子节点仍需维护人员持有的发布密钥进行签名校验，但这种探索为未来构建更具抗审查能力和弹性韧性的分布式网络提供了极具价值的技术蓝图。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：Hacker News Frontpage</span>
+          <a href="https://github.com/plainprince/pwb" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-3">
+      <h3 class="news-title">以15分钟极限游戏生成作为评估AI模型的创新基准</h3>
+      
+      <p class="news-summary">极客社区提出一项全新的AI能力基准测试：要求大模型在15分钟内通过单次提示词纯程序化生成可玩游戏。</p>
+      <details class="full-article" data-article-id="art-3">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>继此前引发热议的Pelicans测试之后，开发者社区近期推出了一种更具挑战性的AI大模型基准测试方法：限时15分钟内实现单次提示词的纯程序化游戏创作，以此彻底避免模型训练集污染带来的“刷榜”现象。该基准设定了极其严苛的规则，包括设定严格的时间预算、必须采用纯程序化生成、禁止使用任何图像生成工具或预定义素材。</p><p>在这一测试标准下，AI模型必须接受单次提示词的极限考验，且不允许进行后续多轮对话修正，同时严禁调用外部库和依赖项，仅允许使用 harness 本身运行测试所需的固定基础工具。最终的评估指标直指游戏完成度与3A大作之间的差距，测试结果显示，尽管面临诸多约束，大模型在过去6个月里在程序化生成游戏和视频等多媒体内容方面的能力已经取得了长足的进步。</p><p>业内分析认为，这种结合了时间边界与代码自动生成的基准测试，比传统的静态考题更能真实反映AI在复杂工程项目中的架构设计、逻辑推演以及实时纠错能力。随着具身智能和生成式代理的普及，面向特定工业级场景的高效基准正在成为衡量AI技术成熟度的核心标尺。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：Hacker News Frontpage</span>
+          <a href="https://news.ycombinator.com/item?id=50864361" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">💼 财经与商业</h2>
+    <article class="news-card" id="art-4">
+      <h3 class="news-title">美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&amp;w=1920&amp;h=1080" alt="美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">独立安全研究员发现尼日利亚、埃塞俄比亚等多国边境控制系统存在严重漏洞，导致大批全球名流的护照与生物识别数据曝光。</p>
+      <details class="full-article" data-article-id="art-4">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>美国独立安全研究员Eaton Zveare近日在伦敦黑帽安全大会上披露了一起震惊全球的跨境网络安全事件。他在调查中发现，包括尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚和加纳在内的多个国家国际边境控制系统存在致命安全漏洞，允许黑客轻易入侵政府后台管理门户并访问非公开的移民及签证记录。</p><p>此次漏洞曝光影响了数十位全球知名人物，其中包括OpenAI首席执行官山姆·奥特曼、微软联合创始人比尔·盖茨，以及多位欧洲、亚洲的现任及前任国家政要与英国王室成员。研究员在博客中展示了部分被打码的护照扫描件和签证申请文件，涉及法国总统马克龙、印度总理莫迪及英国前首相托尼·布莱尔等人。据其透露，在某些极端的越权情况下，他甚至能够直接批准或拒绝签证申请、修改签证费用及管理驱逐出境档案。</p><p>*该安全研究员强调，他在发现这些漏洞后已第一时间向相关涉事政府进行了负责任的漏洞披露，目前所有已知漏洞均已修补。然而，在当前全球范围内AI加速的网络攻击浪潮背景下，国家级关键数据基础设施的脆弱性再次引发了国际社会对网络安全的极度忧虑。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-5">
+      <h3 class="news-title">美国最大二手车拍卖商Manheim：不惧数字新势力挑战</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108565887-1796675649239-UPDATED_261204_cn-03-con_manheim_finalized_sequence_Copy_0100_00_39_01Still005.png?v=1796676160&amp;w=1920&amp;h=1080" alt="美国最大二手车拍卖商Manheim：不惧数字新势力挑战" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">面对Carvana与Openlane等线上二手车平台的竞争，全美最大批发拍卖商Manheim依托其庞大实体网络展现出强劲增长势头。</p>
+      <details class="full-article" data-article-id="art-5">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在汽车零售行业的幕后，二手车批发拍卖市场扮演着至关重要的枢纽角色。近年来，以Carvana及Openlane为代表的线上拍卖新势力对传统批发市场发起了一轮又一轮的冲击。不过，作为美国规模最大的批发车拍卖企业，Manheim对此表现得相当从容，并强调其深厚的实体产业根基和规模优势是数字新秀难以轻易复制的。</p><p>考克斯汽车（Cox Automotive）库存解决方案总裁Grace Huang在近日参观曼海姆新泽西州博登敦拍卖场时指出：“我们多年来积累的体量与行业专业度，绝不是任何一家公司在明天就能凭空复制出来的。”根据考克斯汽车的预测，2026年全美二手车销量预计将达到3850万辆，远超161万辆的新车预期，其中批发管道将处理约118万辆汽车，较2022年的低谷显著回升。</p><p>尽管数字化拍卖平台吸引了部分年轻车商的目光，但传统线下拍卖行凭借庞大的物理场地、严苛的车辆检测标准以及经销商生态网络，依然牢牢占据着二手车流通的核心链条。随着车企以旧换新和租赁市场的持续繁荣，巨头们正通过线上线下融合的方式巩固其在碎片化二手车市场中的定价权与垄断优势。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-6">
+      <h3 class="news-title">《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&amp;w=1920&amp;h=1080" alt="《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">随着多部好莱坞超级大片即将上映，StubHub和eBay等第三方平台的电影票转售价格暴涨，部分黄牛票飙升至600美元。</p>
+      <details class="full-article" data-article-id="art-6">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>随着迪士尼的《复仇者联盟：末日之战》与天舞影业的《沙丘：第三部》首映日临近，全球影迷的热情被彻底点燃，而这也引来了大批电影票黄牛的疯狂炒作。在StubHub、eBay等第三方票务转售平台上，部分黄金场次的电影票价格被炒到数百美元一张。例如，有网友在12月7日以总计600美元的价格买下了两张在纽约AMC林肯广场巨幕厅观看《沙丘：第三部》的门票。</p><p>除纽约外，达拉斯、旧金山、圣安东尼奥以及罗德岛等多个城市的影院首映票在二手市场上也被公开挂牌出售，单座标价普遍在100至300美元之间。这种开盘即遭疯狂抢购的现象并不令人意外，粉丝们为了抢在社交媒体剧透前第一时间走进影院，往往愿意支付高昂的溢价。这让人回想起2019年《复仇者联盟：终局之战》上映时创下的历史性票房首周末纪录。</p><p>业内人士分析指出，除了漫威宇宙后续剧情走向的巨大吸引力外，《沙丘：第三部》在IMAX等特殊巨幕厅的排片稀缺性也是推高黄牛票价的关键因素。面对日益猖獗的恶意抢票与高价转售，各大院线和票务平台正面临着平衡粉丝体验与打击黄牛倒卖的巨大治理压力。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-7">
+      <h3 class="news-title">AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战</h3>
+      <img class="news-img" src="https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&amp;w=1920&amp;h=1080" alt="AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">面对AI加剧的空前网络安全威胁，全球安全软件与事件响应团队连轴运转，企业争相高薪招募急需的安全专业人才。</p>
+      <details class="full-article" data-article-id="art-7">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在安全软件厂商Sophos担任专业服务与事件响应副总裁的Dan Levesque已经连续17天没有停下手中的工作。他所带领的团队正日夜兼程地为那些遭到AI驱动型网络攻击而陷入瘫痪的客户提供紧急救援，工作负载每小时都在呈几何级数加剧。为了应对暴增的业务需求，他在过去一周半内在自己原本33人的团队中紧急增开了12个岗位，并计划在未来六周内将团队规模扩充至50人。</p><p>“这是网络事件响应行业的‘新冠疫情’，”Levesque形容道，“你需要将大量人手投放到那些遭遇黑客攻击瘫痪的客户现场。”这种极端的工作状态并非孤例，全球网络安全行业当前普遍面临客户咨询暴增的巨大压力。随着人工智能技术被威胁团伙广泛应用于自动化漏洞挖掘与精准钓鱼攻击，各行各业都在慌忙升级其陈旧的数字化防御系统。</p><p>上周美国国家安全局（NSA）公开敦促企业加紧修补防范AI安全风险的系统漏洞，更是直接引爆了业界的恐慌情绪。全球网络安全公司和咨询顾问目前正处于极度缺人的窘境，各大企业纷纷调整组织架构并展开高薪抢人大战，以应对这场由前沿AI技术撕开的数字安全防线危机。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：CNBC Top News</span>
+          <a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">🌍 国际时政与全球要闻</h2>
+    <article class="news-card" id="art-8">
+      <h3 class="news-title">塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg" alt="塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">塞尔维亚贝尔格莱德附近一家大型炸药厂突发剧烈爆炸，导致多人死亡、数百人受伤，周边数千居民紧急疏散。</p>
+      <details class="full-article" data-article-id="art-8">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>当地时间本周，塞尔维亚首都贝尔格莱德西南方向的巴里奇（Baric）镇附近一家大型炸药制造厂发生了一场毁灭性的特大爆炸。据当地官方初步通报，这起灾难性的爆炸事故已经造成多人不幸遇难，数百人不同程度受伤，现场升起巨大的蘑菇云与浓烟，震动波及数公里之外的区域。</p><p>由于担心厂区内存放的大量化学原料和未引爆的弹药会引发次生灾害，当地政府已紧急敦促巴里奇镇及周边地区的数千名居民连夜撤离家园。塞尔维亚内政部的高级官员在事后向媒体表示，爆炸核心区域及周边“非常大的一部分城镇建筑”在冲击波中遭到严重损毁，房屋窗户破碎、墙体坍塌，救援物资正源源不断向灾区汇集。</p><p>目前，当地消防、防化部队以及医疗救援人员正在全力搜救被困在废墟中的幸存者，并对厂区残留火势进行降温扑灭。这起严重的工业安全事故不仅给当地民众生命财产安全造成了巨大损失，也引发了塞尔维亚社会对高危易爆企业安全监管漏洞的深度反思与强烈震动。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC World</span>
+          <a href="https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-9">
+      <h3 class="news-title">加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" alt="加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">汗尤尼斯纳赛尔医院的医护人员冒着空袭危险，成功从一名在以色列空袭中身亡的孕妇腹中剖腹产下一名健康的男婴。</p>
+      <details class="full-article" data-article-id="art-9">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在战火纷飞的加沙地带，巴勒斯坦医护人员创造了一个生命的奇迹。据当地医疗部门透露，汗尤尼斯纳赛尔医院的儿科医生在一次紧急手术中，成功从37岁孕妇Rawya Abu Musa的腹中将一名婴儿救出。就在手术前不久，这位母亲和她38岁的丈夫Tawfiq Abu Musa在以色列的一场定点空袭中双双身亡，救援人员推测其丈夫正是此次空袭的目标。</p><p>空袭击中了al-Mawasi地区由波纹铁皮搭建的临时住所，导致惨剧发生。社交媒体流出的视频画面显示，这名幸运得救的新生儿虽然失去了双亲，但被救出时生命体征平稳，眼睛睁开，目前已被紧急转入医院的新生儿重症监护室（NICU）并连上呼吸机接受进一步观察。</p><p>此次空袭发生在以色列新任总理加迪·埃森科特上任后的前两天，加沙民防机构称连日来的密集轰炸已造成至少15人丧生。尽管战事惨烈，这场在废墟与硝烟中完成的生死救援，依然展现了加沙医务工作者在绝境中对生命的坚守，引发了国际社会对平民在冲突中遭受苦难的广泛关注。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC World</span>
+          <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-10">
+      <h3 class="news-title">瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" alt="瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">第三方支付服务商Apexx发生安全事件，导致瑞安航空、捷特航空等欧洲航司的数十万乘客个人信息遭到非授权访问。</p>
+      <details class="full-article" data-article-id="art-10">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>欧洲航空业再遭网络安全打击。瑞安航空（Ryanair）与捷特航空（Jet2）近日证实，两家公司因第三方支付服务供应商Apexx遭遇恶意网络攻击，导致大量乘客的个人数据发生泄露。瑞安航空表示，此次事件影响了约50万名乘客的个人隐私信息，但幸运的是用户的银行支付密码等关键财务数据并未遭到黑客窃取；而捷特航空则有75万名客户的有限个人数据受影响，其中23名受影响较重的用户已被逐一通知。</p><p>支付服务商Apexx向媒体确认，公司确实检测到了一起针对系统的数据安全事件，但在发现后已迅速采取隔离措施将风险遏制。除了上述航司外，英国销售平台Gumtree也在同日报告了一起涉及私人客户信息的安全事件；英国Premier Inn酒店集团也宣布正在调查一起未经授权访问客户预订信息的独立网络事件。</p><p>这一连串的大规模数据泄露事件发生在近期全球网络攻击频发的敏感节点。仅在过去一周内，澳大利亚的Woolworths超市和澳大利亚邮政便遭遇了影响数百万用户的网络攻击，新加坡樟宜机场也披露了约170万旅客个人数据受波及的事件，再次敲响了全球供应链数字安全的警钟。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC World</span>
+          <a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-11">
+      <h3 class="news-title">金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权</h3>
+      <img class="news-img" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg" alt="金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">热门歌曲《Somebody That I Used To Know》原唱Gotye向法院起诉Doechii及其厂牌侵权，索赔至少1000万美元。</p>
+      <details class="full-article" data-article-id="art-11">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>凭借2012年全球现象级热单《Somebody That I Used To Know》闻名的音乐人Gotye（本名Wouter de Backer）近日正式将美国说唱歌手Doechii告上洛杉矶联邦法院，指控其涉嫌严重的版权侵权。诉讼指控Doechii在获得2026年格莱美最佳音乐录影带奖的热门单曲《Anxiety》中，大段采样了Gotye的经典旋律，然而Gotye至今“没有收到过一美元”的版税分成。</p><p>起诉书显示，虽然Doechii在格莱美颁奖典礼的领奖台上曾公开向Gotye表达感谢，且Gotye也作为词曲作者在《Anxiety》中署名，但双方代表律师团队在歌曲于2025年3月正式发布前并未敲定最终的授权许可协议。Gotye方面指控Doechii及其背后的国会唱片、环球音乐集团（UMG）以及Top Dawg娱乐公司在财务条款未达成一致的情况下“恶意抢跑发行”，将其定性为教科书级别的明目张胆侵权，并索赔至少1000万美元。</p><p>这起诉讼在国际音乐界引发了强烈反响。当年红遍全球的独立神曲《Somebody That I Used To Know》为Gotye带来了巨大的声誉与商业回报，而如今围绕热门说唱采样权引发的千万美元官司，再次折射出数字音乐版权交易中长期存在的法律漏洞与商业利益博弈。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：BBC World</span>
+          <a href="https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">🇨🇳 国内热点与社会民生</h2>
+    <article class="news-card" id="art-12">
+      <h3 class="news-title">中央经济工作会议在北京举行，释放扩大内需与就业优先重磅信号</h3>
+      
+      <p class="news-summary">中央经济工作会议总结2026年经济工作并部署2027年任务，明确提出把实施扩大内需战略和就业优先战略摆在突出位置。</p>
+      <details class="full-article" data-article-id="art-12">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>中央经济工作会议于12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话。会议全面总结了2026年我国经济工作，深入分析当前经济形势，并对2027年经济工作作出系统部署。面对国际形势演变与国内转型发展的双重挑战，我国经济在“十五五”开局之年展现出稳健前行、结构向优的强劲韧性，新质生产力引领带动作用不断增强。</p><p>会议着眼于新征程上的宏观调控新要求，释放出多个重磅政策信号。其中备受瞩目的核心亮点，是将“把实施扩大内需战略和就业优先战略摆在突出位置”。专家指出，扩大内需是经济工作的战略基点，就业优先是民生领域的基础性战略，将这两大战略并列谋划是宏观经济治理理论与实践的重大创新，旨在通过稳定的就业带动居民收入增长，进而激发消费活力，最终形成企业投资与居民消费互促共进的良性循环。</p><p>此外，会议强调要主动适应并引领新一轮科技革命和产业变革，持续深化改革开放，筑牢安全屏障。这一系列精准有力、统筹兼顾的战略部署，不仅为确保“十五五”顺利推进夯实了坚实基础，也为动荡不安的世界经济注入了宝贵的稳定性与确定性。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：中新网要闻</span>
+          <a href="https://www.chinanews.com.cn/gn/2026/12-12/10747420.shtml" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <h2 class="section-heading">💡 行业深度与商业洞察</h2>
+    <article class="news-card" id="art-13">
+      <h3 class="news-title">鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑</h3>
+      <img class="news-img" src="https://images.tmtpost.com/uploads/images/2026/12/2487fd97dce2b2de418be445e78785f5_1797070045.jpg" alt="鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">成立不足两年半的鹿明机器人逆势斩获数亿元A+轮融资，选择成为行业“卖铲人”专注于提供具身智能训练数据。</p>
+      <details class="full-article" data-article-id="art-13">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>在今年下半年具身智能一级市场投融资规模持续下滑、部分头部企业老股转让遭遇折价抛售的行业寒冬中，成立不到两年半的鹿明机器人却逆势完成了数亿元的A+轮融资，累计融资金额正式突破10亿元。本轮融资汇聚了中泰资本、柯力传感、雄安未来产业基金等众多知名机构，引发了业内对具身智能底层商业逻辑的深度探讨。</p><p>当宇树科技、智元机器人等同行都在激烈厮杀整机人形机器人赛道时，鹿明机器人从创立之初便将自己定位为“具身智能的数据工厂”，选择做淘金热里的“卖铲人”。行业共识显示，训练一个具备通用泛化能力的具身模型至少需要千万小时级的物理交互数据，而截至2026年初全球合规可用的真实交互数据总量仅约50万小时，数据短缺成为制约整个行业落地的最大瓶颈。鹿明通过自研FastUMI Pro等数据采集系统，大幅压缩了单条数据采集时间并显著降低了成本。</p><p>然而，这种“左手数据、右手整机”的双重角色也为其带来了潜在的商业化身份焦虑。作为既是教练员又是比赛选手的参赛者，如何在服务同行的同时避免与下游具身整机客户产生潜在的竞争冲突，将是鹿明机器人在冲刺规模化量产道路上必须直面的关键考验。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：钛媒体</span>
+          <a href="https://www.tmtpost.com/8238148.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
+    </article>
+    <article class="news-card" id="art-14">
+      <h3 class="news-title">全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁</h3>
+      <img class="news-img" src="https://images.tmtpost.com/uploads/images/2026/12/3cb75fc5583b911070e99b9dc939f622_1797070021.jpg" alt="全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁" loading="lazy" onerror="this.style.display='none'" />
+      <p class="news-summary">Anthropic的密码学研究成果引发市场对加密货币大跌与全球网络安全恐慌，促使巨头紧急推动后量子密码迁移。</p>
+      <details class="full-article" data-article-id="art-14">
+        <summary><span>📖 点击展开详细中文全文</span><span style="color:var(--muted);font-size:0.82rem;">展开 / 收起</span></summary>
+        <div class="full-body">
+          <p>当地时间12月8日，人工智能公司Anthropic宣布全面禁止用户利用Claude开发或改进密码破解方法，将这场持续了一周多的全球“密码惊魂”推向高潮。此前，Anthropic公开了4篇由AI深度主导、攻克作为未来量子屏障的“格密码学”变体的研究论文，虽然学术界随后澄清这种“银河级算法”在现实中根本无法被算力支撑落地，但依然引发了市场对加密资产安全性的极度恐慌，导致比特币一度暴跌并引发数十万人爆仓。</p><p>随后事件急速升级。12月2日，美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）等三大机构联合发布紧急简报，敦促所有关键基础设施立即向后量子密码（PQC）升级。紧接着，苹果、谷歌、微软、亚马逊、Meta、Cloudflare及OpenAI等9家全球顶尖科技巨头和开源基金会破荒荒同步发表联合声明，呼吁全球互联网加速推进密码体系迁移。</p><p>这场由前沿AI技术无意间撕开的密码焦虑，让全社会猛然惊觉人类数字社会的底层安全防线远比想象中脆弱。随着Cloudflare将PQC部署目标大幅提前，谷歌Chrome宣布停用部分传统椭圆曲线证书，一场规模空前的全球网络安全升级赛跑已经全面打响。</p>
+        </div>
+        <div class="source-foot">
+          <span>信息来源：钛媒体</span>
+          <a href="https://www.tmtpost.com/8238236.html" target="_blank" rel="noopener">查看原始出处 ↗</a>
+        </div>
+      </details>
     </article>
   </div>
+  <script>
+    (function () {
+      function openHashArticle() {
+        const hash = window.location.hash.replace("#", "");
+        if (!hash) return;
+        const target = document.getElementById(hash);
+        if (!target) return;
+        const details = target.querySelector("details");
+        if (details) details.open = true;
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      window.addEventListener("load", openHashArticle);
+      window.addEventListener("hashchange", openHashArticle);
+    })();
+  </script>
 </body>
 </html>

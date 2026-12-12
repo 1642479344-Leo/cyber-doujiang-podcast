@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Sat, 12 Dec 2026 12:09:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:43:10 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -29,64 +29,85 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <item>
-      <title>赛博豆浆油条 | 12月12日：塞尔维亚军工厂巨爆与大模型一键生成游戏</title>
+      <title>赛博豆浆油条 | 12月12日：AI密码危机引发全球惊魂与具身智能数据淘金热</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html</link>
       <guid isPermaLink="false">cyber-doujiang-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:09:35 +0000</pubDate>
-      <description><![CDATA[今日看点：塞尔维亚军工厂发生超大规模爆炸波及多名中国公民；AI 迈入一键 15 分钟生成游戏新阶段；全球网络安全与数据泄露事件频发。]]></description>
-      <itunes:summary>今日看点：塞尔维亚军工厂发生超大规模爆炸波及多名中国公民；AI 迈入一键 15 分钟生成游戏新阶段；全球网络安全与数据泄露事件频发。</itunes:summary>
-      <content:encoded><![CDATA[<h1>赛博豆浆油条 | 晨间新闻速递</h1>
-<p>各位听友早上好！今天是 2026年12月12日，星期六。一杯豆浆，一根油条，带你快速消化过去 24 小时全球科技、商业与时政大事件。</p>
-<h2>📋 今日三大核心看点</h2>
+      <pubDate>Sat, 12 Dec 2026 12:43:10 +0000</pubDate>
+      <description><![CDATA[今日聚焦：Anthropic密码学研究引发全球AI安全惊魂，多国边境漏洞曝光高官政要隐私，具身智能数据工厂逆势融资，腾讯音乐MAU承压但商业化稳健。]]></description>
+      <itunes:summary>今日聚焦：Anthropic密码学研究引发全球AI安全惊魂，多国边境漏洞曝光高官政要隐私，具身智能数据工厂逆势融资，腾讯音乐MAU承压但商业化稳健。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
 <ul>
-<li>💥 <strong>塞尔维亚军工厂发生毁灭性爆炸</strong>：超千人受伤，波及 14 名中国公民，当地正排查破坏可能。</li>
-<li>🎮 <strong>AI 游戏创作迎来质变</strong>：Astra 6.3 实现 15 分钟单次提示词一键生成全功能 procedural 游戏。</li>
-<li>🔒 <strong>全球数据安全拉响警报</strong>：多位科技巨头与政要护照数据泄露，欧洲多家航司遭遇黑客袭击。</li>
+<li>🤖 前沿AI攻防战：Anthropic发布格密码学研究成果震撼业界，引发全球网络巨头紧急转向后量子密码迁移。</li>
+<li>💼 边境数据黑洞：安全研究员揭露多国边境系统漏洞，包括山姆·奥特曼和比尔·盖茨在内的政商名流护照数据遭曝光。</li>
+<li>🎵 音乐流媒体变局：腾讯音乐MAU面临字节汽水音乐与番茄音乐的强力分流，但付费订阅与ARPPU值逆势上涨。</li>
 </ul>
-<hr />
 <h2>🤖 科技与 AI 动态</h2>
-<ul>
-<li><strong>AI 电影遭遇“低成本困境”</strong>：The Verge 评论指出，今年的大制作 AI 电影多为好莱坞大片的拙劣模仿，缺乏前代独立低成本作品的独特人类灵性。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">原文</a></li>
-<li><strong>Astra 6.3 开启 15 分钟一键游戏时代</strong>：开发者实测仅需高推理努力和单次提示词，无需预制素材，即可在 15 分钟内生成无依赖的 2D 像素风过程生成游戏。 <a href="https://news.ycombinator.com/item?id=50864361">原文</a></li>
-<li><strong>Google SynthID 升级支持 C2PA 元数据</strong>：Google 旗下 AI 水印检测工具现可同时识别 C2PA 内容凭证，更精准追踪 AI 生成或编辑的多媒体内容。 <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">原文</a></li>
-<li><strong>Zoox 联合创始人推出变形配送机器人</strong>：Hyprlabs 旨在通过独特的商业模式彻底消除消费者的配送费用。 <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">原文</a></li>
-<li><strong>Switch 2 存储卡选购指南</strong>：分析指出 Switch 2 所采用的 microSD Express 卡性能显著提升，购买时追求性价比即可。 <a href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy">原文</a></li>
-</ul>
+<h3>AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂</h3>
+<p><img alt="AI低成本粉丝短剧失去人类原作的粗糙质感与灵魂" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0,0,92.466247558594,94.906056078174" /><br />
+近期涌现的一系列AI生成短剧试图模仿低成本粉丝自制剧的风格，却缺乏人类业余爱好者在作品中倾注的真挚情感与草根独创性。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>开源开发者打造P2P去中心化无服务器纯净互联网</h3>
+<p><img alt="开源开发者打造P2P去中心化无服务器纯净互联网" src="https://opengraph.githubassets.com/feb8496dc0d777fd017cb6c8ef27caf62b0ccb66f1bff5f8247613c099c5abf8/plainprince/pwb" /><br />
+基于Rust语言开发的PlainWeb项目实现了一个无中心服务器、原生去中心化搜索与分布式域名的点对点网络。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-2">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>以15分钟极限游戏生成作为评估AI模型的创新基准</h3>
+<p>极客社区提出一项全新的AI能力基准测试：要求大模型在15分钟内通过单次提示词纯程序化生成可玩游戏。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-3">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
 <h2>💼 财经与商业</h2>
-<ul>
-<li><strong>科技巨头护照数据遭黑客曝光</strong>：美研究人员发现边境网络安全漏洞，导致 Sam Altman、Bill Gates 及英国王室等高管政要的生物识别与行程数据泄露。 <a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html">原文</a></li>
-<li><strong>二手车拍卖巨头 Manheim 无惧竞争</strong>：面对 Carvana 等新势力，美国最大二手车拍卖网络正通过重金投资巩固其年流通超千万辆的行业地位。 <a href="https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html">原文</a></li>
-<li><strong>热门电影门票转售价格飙升</strong>：伴随《Avengers: Doomsday》与《Dune: Part Three》上映临近，黄牛票及转售平台上演“天价”抢座潮。 <a href="https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html">原文</a></li>
-<li><strong>网络安全人才荒加剧</strong>：密集爆发的网络攻击迫使华盛顿拉响警报，各大企业正疯狂进行员工调岗与高薪抢人。 <a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html">原文</a></li>
-</ul>
+<h3>美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露</h3>
+<p><img alt="美安全专家曝多国边境漏洞，奥特曼与盖茨护照数据险遭泄露" src="https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&amp;w=1920&amp;h=1080" /><br />
+独立安全研究员发现尼日利亚、埃塞俄比亚等多国边境控制系统存在严重漏洞，导致大批全球名流的护照与生物识别数据曝光。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美国最大二手车拍卖商Manheim：不惧数字新势力挑战</h3>
+<p><img alt="美国最大二手车拍卖商Manheim：不惧数字新势力挑战" src="https://image.cnbcfm.com/api/v1/image/108565887-1796675649239-UPDATED_261204_cn-03-con_manheim_finalized_sequence_Copy_0100_00_39_01Still005.png?v=1796676160&amp;w=1920&amp;h=1080" /><br />
+面对Carvana与Openlane等线上二手车平台的竞争，全美最大批发拍卖商Manheim依托其庞大实体网络展现出强劲增长势头。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元</h3>
+<p><img alt="《沙丘3》与《复联》首映临近，电影票黄牛转售价飙升至数百美元" src="https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&amp;w=1920&amp;h=1080" /><br />
+随着多部好莱坞超级大片即将上映，StubHub和eBay等第三方平台的电影票转售价格暴涨，部分黄牛票飙升至600美元。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战</h3>
+<p><img alt="AI驱动的网络攻击狂潮逼迫全球企业陷入疯狂抢人大战" src="https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&amp;w=1920&amp;h=1080" /><br />
+面对AI加剧的空前网络安全威胁，全球安全软件与事件响应团队连轴运转，企业争相高薪招募急需的安全专业人才。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
 <h2>🌍 国际时政与全球要闻</h2>
-<ul>
-<li><strong>塞尔维亚军工厂发生剧烈爆炸</strong>：贝尔格莱德郊区工厂大爆炸已造成超千人受伤及未知人员伤亡，当地官员正调查是否涉嫌“破坏”。 <a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">原文</a></li>
-<li><strong>瑞安航空（Ryanair）与 Jet2 遭遇数据泄露</strong>：近 58 万名乘客的有限个人数据在黑客袭击中受影响，欧洲航空业信息安全再受审视。 <a href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o">原文</a></li>
-<li><strong>澳大利亚全境发布热浪预警</strong>：盛夏第二轮极端热浪席卷全澳，多州最高气温直逼 40℃ 且短期内难以缓解。 <a href="https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt">原文</a></li>
-<li><strong>法国政坛黑马崛起</strong>：戛纳右翼市长 David Lisnard 以自由市场激进派姿态在总统民调中急速上升，被称为法国政坛的“米莱”。 <a href="https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen">原文</a></li>
-</ul>
+<h3>塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡</h3>
+<p><img alt="塞尔维亚首都附近爆炸厂发生毁灭性大爆炸，造成惨重伤亡" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg" /><br />
+塞尔维亚贝尔格莱德附近一家大型炸药厂突发剧烈爆炸，导致多人死亡、数百人受伤，周边数千居民紧急疏散。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿</h3>
+<p><img alt="加沙医生在空袭废墟中奇迹般剖腹产救出遇难母亲腹中婴儿" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" /><br />
+汗尤尼斯纳赛尔医院的医护人员冒着空袭危险，成功从一名在以色列空袭中身亡的孕妇腹中剖腹产下一名健康的男婴。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁</h3>
+<p><img alt="瑞安航空与捷特航空遭遇严重数据泄露，超57万乘客隐私受威胁" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png" /><br />
+第三方支付服务商Apexx发生安全事件，导致瑞安航空、捷特航空等欧洲航司的数十万乘客个人信息遭到非授权访问。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权</h3>
+<p><img alt="金曲奖得主Gotye因未收到分成正式起诉说唱歌手Doechii侵权" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg" /><br />
+热门歌曲《Somebody That I Used To Know》原唱Gotye向法院起诉Doechii及其厂牌侵权，索赔至少1000万美元。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-11">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
 <h2>🇨🇳 国内热点与社会民生</h2>
-<ul>
-<li><strong>14名中国公民在塞尔维亚爆炸中受伤</strong>：中国驻塞尔维亚大使馆证实，有 14 名中国公民因军工厂爆炸事故受波及留院治疗，使馆已启动应急机制。 <a href="https://www.chinanews.com.cn/hr/2026/12-12/10747551.shtml">原文</a></li>
-<li><strong>广东外贸总量突破 10 万亿元</strong>：前 11 个月广东货物贸易进出口增长 25.7%，成为全国首个跨越 10 万亿大关的省份。 <a href="https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml">原文</a></li>
-<li><strong>云南花卉产业标准化升级</strong>：通过自主育种与统一分级竞价，云花正加速通过全国统一大市场走向国际。 <a href="https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml">原文</a></li>
-<li><strong>演唱会搬进电影院</strong>：王俊凯首部个人演唱会电影《“当·潮汐漫溢”》上映，为难以抢到实体票的粉丝提供全新观影体验。 <a href="https://www.chinanews.com.cn/cul/2026/12-12/10747538.shtml">原文</a></li>
-</ul>
-<h2>💡 行业深度与洞察</h2>
-<ul>
-<li><strong>具身智能的“身份焦虑”</strong>：钛媒体盘点鹿明机器人等企业的数亿融资，剖析具身智能硬件厂商在“数据与整机”两端的博弈。 <a href="https://www.tmtpost.com/8238148.html">原文</a></li>
-<li><strong>腾讯与字节的流量音乐博弈</strong>：腾讯系 MAU 虽出现变动，但字节正通过更强变现逻辑切入音乐与流量生态。 <a href="https://www.tmtpost.com/8237989.html">原文</a></li>
-<li><strong>固态变压器（SST）赛道升温</strong>：中科海奥拿下 IGBT 均压专利，揭示新型电力基建背后的核心技术争夺战。 <a href="https://www.tmtpost.com/8238170.html">原文</a></li>
-</ul>
-<hr />
-<h2>🔍 今日深度拆解预告</h2>
-<p>在今天的节目中，我们将重点深度剖析以下三个话题：<br />
-1. <strong>塞尔维亚军工厂大爆炸</strong>：梳理事件对海外公民安全及欧洲地缘工业安全的深远影响。<br />
-2. <strong>Astra 6.3 与 AI 游戏革命</strong>：探讨一键 15 分钟生成游戏的技术边界与未来独立游戏开发范式的改变。<br />
-3. <strong>全球网络安全失守潮</strong>：从政要护照泄露到航司数据被盗，解析数字时代企业底线防线的严峻挑战。</p>]]></content:encoded>
-      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.mp3" length="7826938" type="audio/mpeg" />
-      <itunes:duration>00:10:52</itunes:duration>
+<h3>中央经济工作会议在北京举行，释放扩大内需与就业优先重磅信号</h3>
+<p>中央经济工作会议总结2026年经济工作并部署2027年任务，明确提出把实施扩大内需战略和就业优先战略摆在突出位置。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑</h3>
+<p><img alt="鹿明机器人完成数亿元融资，揭秘具身智能数据工厂的身份焦虑" src="https://images.tmtpost.com/uploads/images/2026/12/2487fd97dce2b2de418be445e78785f5_1797070045.jpg" /><br />
+成立不足两年半的鹿明机器人逆势斩获数亿元A+轮融资，选择成为行业“卖铲人”专注于提供具身智能训练数据。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-13">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h3>全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁</h3>
+<p><img alt="全景复盘12月密码惊魂周：从AI破解传闻到全球基建更换密码锁" src="https://images.tmtpost.com/uploads/images/2026/12/3cb75fc5583b911070e99b9dc939f622_1797070021.jpg" /><br />
+Anthropic的密码学研究成果引发市场对加密货币大跌与全球网络安全恐慌，促使巨头紧急推动后量子密码迁移。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.html#art-14">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>全球密码惊魂周：AI逼近密码学底线与后量子加密迁移</li>
+<li>具身智能降温下的数据荒：鹿明机器人逆势获数亿融资的商业逻辑</li>
+<li>免费模式对决付费墙：腾讯音乐MAU下滑与字节音乐的商业化边界</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-12.mp3" length="9293040" type="audio/mpeg" />
+      <itunes:duration>00:12:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
