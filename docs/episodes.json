@@ -1,5 +1,166 @@
 [
   {
+    "date_str": "2026-12-14",
+    "title": "赛博豆浆油条 | 12月14日：苹果2027年迎史诗级产品狂潮",
+    "summary_one_liner": "今日聚焦苹果2027年产品爆发路线图、宗馥莉在娃哈哈的艰难突围、甘肃会宁5.8级地震灾情，以及全球地缘政治与资本市场的最新动荡。",
+    "highlights": [
+      "🍎 传苹果将于2027年迎来历史上最大产品狂潮，智能眼镜、折叠屏及iPhone新品齐发。",
+      "🥤 宗馥莉面临艰难突围：宏胜集团定下300亿目标，但娃哈哈商标授权到期引发产权与市场博弈。",
+      "📉 Wall Street股市遭遇连续阴跌，AI基建融资担忧及美联储2027年降息预期压制市场情绪。"
+    ],
+    "articles": [
+      {
+        "article_id": "art-1",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "传苹果2027年将迎来史上最大产品狂潮：智能眼镜与全系iPhone蓄势待发",
+        "summary": "据彭博社名记Mark Gurman透露，苹果为庆祝iPhone诞生20周年，将在2027年迎来公司历史上规模最大的产品密集发布期，推出首款智能眼镜、新一代iPhone及全面升级的AI服务器。",
+        "full_text": "苹果公司正紧锣密鼓地筹备其历史上最庞大的产品发布周期。据知情人士透露，2027年作为iPhone问世的20周年纪念，苹果计划推出创纪录数量的新品，其中包括迭代激进的iPhone 18系列、预算版18e以及全新的iPhone Air 2。而在秋季，苹果还将发布下一代旗舰设备iPhone 20 Pro、Pro Max以及Duo 2等，展现出极强的市场进攻姿态。\n\n除了硬件矩阵的全面扩容，苹果备受瞩目的首款智能眼镜也有望在2027年的全球开发者大会（WWDC）上正式亮相，不过其隐私保护机制能否过关仍旧备受市场关注。此外，公司的升级蓝图还包括全新M7系列芯片、全面重构的Apple Watch、带有摄像头的AirPods以及家庭智能设备HomeView的机器人版本，全线产品均深度融合Apple Intelligence以强化Siri的AI表现。",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+        "source": "TechCrunch AI",
+        "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+      },
+      {
+        "article_id": "art-2",
+        "category_id": "tech_ai",
+        "category_name": "🤖 科技与 AI 动态",
+        "title": "大神成功将原生macOS系统移植至OnePlus Pad 2 Pro安卓平板",
+        "summary": "开源极客社区近日成功将原生macOS系统移植到一加Pad 2 Pro平板上，使其完美支持触控、压感手写笔和磁吸键盘，骁龙8 Elite芯片展现出强劲的跨平台性能。",
+        "full_text": "在极客与开源社区的不断探索下，平板电脑的操作系统边界正在被打破。近日，多方技术开发者成功将原生macOS系统直接运行在一加Pad 2 Pro（OPD2413）平板电脑上，不仅完美适配了触控操作、压感手写笔，还支持磁吸键盘的接入。测试显示，该平板搭载的高通骁龙8 Elite处理器在CPU性能表现上已经能够稳稳落在苹果M2和M3芯片之间，为跨平台折腾提供了强大的硬件底座。\n\n尽管目前该项目仍处于预览发布阶段，安装过程会清除平板上的所有安卓、Linux及macOS数据，且部分外设功能和iCloud同步仍在开发完善中，但其展现出的技术潜力令人惊叹。开发者通过详细的引导文档与命令行工具，为高级极客提供了一套将非苹果硬件转化为类Mac体验的完整方案，也再次引发了关于硬件可玩性与跨架构移植的热烈讨论。",
+        "image_url": "https://opengraph.githubassets.com/e1c3687aafff5370ea42866e393c93e7655fd2b5b4421f0dee79ff37c0b449bc/yzddmr6/onepluspad-2pro-macos",
+        "source": "Hacker News Frontpage",
+        "source_url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+      },
+      {
+        "article_id": "art-3",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "美股期指周日晚间小幅回升，华尔街正艰难应对AI基建融资担忧",
+        "summary": "受上周股市连续下滑影响，美股股指期货在周日晚间出现小幅反弹。市场正密切评估AI基建融资风险、通胀压力以及美联储未来可能的加息路径。",
+        "full_text": "经过上周的持续下挫后，美股市场在周日晚间试图重整旗鼓，三大股指期货全线小幅走高。其中道琼斯工业平均指数期货上涨181点或0.4%，标普500指数期货和纳斯达克100指数期货也分别录得0.4%和0.3%的涨幅。上周由于市场对人工智能基建融资的担忧加剧，加上Nscale暂停了与Anthropic相关的数据中心建设，导致英伟达及大型科技股遭遇重挫。\n\n此外，顽固的通胀预期以及美联储官员释放的明年可能进一步加息的信号，也令华尔街神经紧绷。分析人士指出，投资者目前正陷入新一轮对“政策紧缩引发经济衰退”的恐慌之中。不过也有乐观机构认为，在经历科技板块的近期震荡后，“七大科技巨头”的估值已经具备吸引力，市场有望在调整后寻找新的平衡点。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+      },
+      {
+        "article_id": "art-4",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "塞尔维亚国防工厂爆炸事故死亡人数升至14人，全国强化安全警戒",
+        "summary": "塞尔维亚首都贝尔格莱德郊区一家国有炸药厂发生严重连环爆炸，导致14人死亡、逾1700人受伤。当局已将安全级别提升至最高，并不排除蓄意破坏的可能。",
+        "full_text": "塞尔维亚当局于周日宣布，在首都贝尔格莱德郊区巴里奇的一家国有炸药厂发生灾难性连环爆炸后，全国已对关键国防设施全面收紧安保措施。这起事故造成的死亡人数已上升至14人，超过1700人受伤，周围数百栋房屋遭到严重损毁。爆炸威力巨大，在周六凌晨震动了整个贝尔格莱德城市边缘。\n\n由于事发工厂隶属于国营军工与化学制造企业，且欧洲防务供应链近期面临诸多地缘政治威胁，塞尔维亚代总统亚历山大·库皮奇在国家安全委员会紧急会议后下令提升安全等级。目前，事故的具体诱因尚不明确，有组织犯罪检察官已介入调查，且不排除存在外部蓄意破坏的可能性，全国上下正陷入长达三天的哀悼与善后之中。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108569761-1797069282132-gettyimages-2308893976-AFP_E2B62J3.jpeg?v=1797069295&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html"
+      },
+      {
+        "article_id": "art-5",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "美联储主席沃什将面临库克案考验，白宫听证会直击央行独立性",
+        "summary": "白宫针对美联储理事丽莎·库克的房贷欺诈指控举行前所未有听证会，这不仅直接挑战美联储独立性，也将新任主席凯文·沃什推上了艰难抉择的风口浪尖。",
+        "full_text": "一场定于周一举行的白宫听证会将审议针对美联储理事丽莎·库克的按揭贷款欺诈指控，这标志着总统对美联储独立性的持续施压达到了新高度。如果库克再次被总统解职，刚刚接手美联储的主席凯文·沃什将面临极为艰难的选择：是执行行政指令，还是效仿前任杰罗姆·鲍威尔支持库克在诉讼期间留任。司法部将在听证会上陈述指控，而库克律师则严厉指责该听证会形同伏击。\n\n尽管相关指控已持续15个多月且库克本人从未遭到正式刑事起诉，但该事件的政治博弈色彩浓厚。如果由三名成员组成的审查小组建议解职且白宫顺势执行，随之而来的法律诉讼将不可避免地对美国央行的独立决策体系造成猛烈冲击，并成为沃什上台后面临的首个重大政治考验。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+      },
+      {
+        "article_id": "art-6",
+        "category_id": "finance_business",
+        "category_name": "💼 财经与商业",
+        "title": "乌克兰迎战严冬展现战场韧性，却难掩能源基建与空袭危机",
+        "summary": "军事分析显示乌克兰在今年冬季拥有数年来最强的战场阵地，但俄罗斯持续升级的空袭与AI自动化打击正令乌克兰的民用电网和城市安全面临严峻考验。",
+        "full_text": "据军事分析人士与前线指挥官指出，乌克兰武装部队迎来了俄乌冲突爆发以来战场态势相对最稳固的一个冬天，地方上的局部反攻成功遏制了俄军的大规模推进。尽管俄罗斯军队在顿涅茨克等东部地区仍在缓慢推进，但在2026年前11个月里俄军实际夺取的领土面积已远逊于去年，显示出基辅在战术创新与技术应用上的韧性。\n\n然而，乌克兰民众正面临战争爆发以来最为艰难的一个冬季。俄罗斯军队加大了对乌克兰关键电网和 civilian 基础设施的空袭力度，导致第聂伯罗等城市在严寒中陷入大面积黑电。同时，俄军开始在针对基辅等地的空袭中引入人工智能进行自动化目标识别，首都的一起汽车炸弹袭击事件也暴动了乌方的社会士气，严冬之下的攻防战正进入白热化阶段。",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108569837-1797200577156-gettyimages-2308164974-AFP_D9QY3YN.jpeg?v=1797200597&w=1920&h=1080",
+        "source": "CNBC Top News",
+        "source_url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html"
+      },
+      {
+        "article_id": "art-7",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "塞国炸药厂爆炸灾难已致14死逾千七人伤，数千居民流离失所",
+        "summary": "塞尔维亚巴里奇炸药厂大爆炸的死亡人数攀升至14人，超过6000名居民被迫疏散。塞全国进入三天哀悼期，爆炸产生的余震与残留物清理工作仍在艰难持续。",
+        "full_text": "官方最新通报显示，塞尔维亚首都贝尔格莱德附近巴里奇镇一处炸药厂发生的毁灭性大爆炸，已造成14人丧生，超过1700人受伤，仍有6000多名居民无法返回家园。这起发生在周六凌晨的事故摧毁了国营“Prva Iskra”工厂的大部分区域，国家地震研究所监测到该区域在15分钟内发生了10多次连续爆炸，强度甚至相当于2.8级微型地震。\n\n随着塞尔维亚全国开启为期三天的哀悼日，代总统亚历山大·库皮奇表示，虽然地面的整体安全局势在逐步趋向稳定，但在废墟中清理和引爆“残留爆炸物”的工作依然充满危险。工厂负责人指出，最初的爆炸源自自动化烘干炸药的建筑车间，这起近年来罕见的工业安全灾难给塞尔维亚的国防物资生产和民生造成了难以估量的沉重打击。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-8",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "著名摇滚乐队Journey鼓手迪恩·卡斯特罗诺沃去世，享年62岁",
+        "summary": "美国传奇摇滚乐队Journey及奥兹·奥斯本的前鼓手迪恩·卡斯特罗诺沃在亚利桑那州突发医疗紧急情况去世，享年62岁，引发音乐界广泛哀悼。",
+        "full_text": "据家属及当地警方证实，美国著名摇滚乐队Journey的鼓手、曾与已故“黑暗安息日”主唱奥兹·奥斯本同台竞技的迪恩·卡斯特罗诺沃于周六在亚利桑那州斯科茨代尔体育俱乐部遭遇医疗突发状况后不幸离世，享年62岁。警方和消防部门在当晚接警并赶赴现场实施救援，但最终未能挽回这位传奇乐手的生命。\n\n迪恩·卡斯特罗诺沃以其精湛绝伦的鼓技和高亢的声线赢得了数百万乐迷的喜爱。在经历了巡演途中的多次身体健康亮红灯、并于10月份在俄克拉荷马州演唱会期间紧急入院后，他刚刚于上周正式宣布退出坚守了二十多年的Journey乐队，以便将重心转向家庭和健康休养。他的离去标志着摇滚乐坛又一颗璀璨星辰的陨落。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-9",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "美全境举行集会悼念遇害华裔厨师梁杰才，家属呼吁停止仇恨走向团结",
+        "summary": "全美数十座城市数十万人走上街头，抗议华裔厨师梁杰才在纽约地铁遇害案。遇害人家属赴美参加葬礼并呼吁各界以团结化解仇恨，推动亚裔权益保障。",
+        "full_text": "上周末，美国数百万人走上纽约街头及全美各地，举行大规模集会与烛光守夜活动，沉痛悼念上个月在纽约地铁袭击中不幸身亡的中国移民厨师梁杰才（Jacky Liang）。在布鲁克林的追悼现场，梁杰才的家属发表讲话，高喊“We Are Jacky”的口号，呼吁全社会跨越族裔隔阂走向团结，并强烈要求司法公正以及对亚裔群体更扎实的安全保护。\n\n这起悲剧此前因涉案嫌犯为三名未成年人（包括一名12岁男孩）且未被指控仇恨罪而引发中美两国舆论的强烈愤慨。特朗普政府特批了梁杰才家属的赴美签证，使其亲属能够亲自参加本周五举行的葬礼。家属代理律师表示，亲人们对社会各界的声援深表感激，并真诚希望Jacky的离去能够成为凝聚社区、推动公共安全改善的契机，而非撕裂社会的导火索。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-10",
+        "category_id": "world",
+        "category_name": "🌍 国际时政与全球要闻",
+        "title": "邦迪海滩枪击惨案一周年：澳洲社会在伤痛与分裂中寻找治愈之光",
+        "summary": "澳大利亚邦迪海滩枪击惨案过去整整一年，夺走15条生命的枪声依旧回荡在人们心中。遇难者家属与整个澳洲社会仍在尝试面对创伤、重塑裂痕中的希望。",
+        "full_text": "当一年前惨烈的枪声在澳大利亚邦迪海滩响起时，15条鲜活的生命瞬间消逝，其中包括大屠杀幸存者、犹太社区 rabbis 以及见义勇为的前警察。而在所有遇难者中，身穿黄裙、面带微笑的10岁女孩马蒂尔达·比·布里特凡（Matilda Bee Britvan）成为了这场国家悲剧最令人心碎的永恒象征。在过去的365天里，她的父母Michael和Valentyna在承受巨大悲痛的同时，不得不为了另一个年幼的女儿而努力维持生活的坚强。\n\n过去一年间，澳大利亚社会在反思公共安全漏洞之余，也经历着由于种族与宗教对立而带来的撕裂。邦迪海滩的悲剧不仅改变了无数家庭的命运轨迹，也促使整个澳洲国家在纪念遇难者的烛光中重新审视社会的包容性与心理治愈路径。正如遇难女孩父亲所言，人们在废墟中依然在寻找爱的力量，试图用善良与坚韧抚平历史的伤口。",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4aa/live/52a78b60-f540-11f1-8195-9b194497d3ab.jpg",
+        "source": "BBC World",
+        "source_url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "article_id": "art-11",
+        "category_id": "china",
+        "category_name": "🇨🇳 国内热点与社会民生",
+        "title": "甘肃白银市会宁县发生5.8级地震：多地有明显震感，正逢降雪天气",
+        "summary": "甘肃白银市会宁县清晨发生5.8级地震，震源深度10公里。兰州及周边青海、宁夏多地有明显震感，灾区正经历严寒降雪天气，当地正全力排查灾情。",
+        "full_text": "据中国地震台网正式测定，12月14日清晨5时13分，甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8.级地震，震源深度10公里。初步排摸显示，震中位于人口相对较少的乡村地带。许多居民在睡梦中被强烈的摇晃惊醒，距离震中约150公里的兰州主城区以及临近的青海、宁夏部分城市均有明显震感，部分老旧房屋和农村土坯房出现裂缝或轻微坍塌。\n\n值得注意的是，甘肃多地近期正迎来大范围降雪天气，震中会宁县气温已跌至零下8℃。地震发生后，当地应急、宣传等部门迅速开展灾情排查与救援准备工作。面对严寒与降雪的双重考验，灾区群众的防寒保暖和临时安置成为当前各项工作的重中之重，当地社会秩序在震后很快恢复了平稳。",
+        "image_url": "",
+        "source": "中新网要闻",
+        "source_url": "https://www.chinanews.com.cn/sh/2026/12-14/10748065.shtml"
+      },
+      {
+        "article_id": "art-12",
+        "category_id": "china",
+        "category_name": "🇨🇳 国内热点与社会民生",
+        "title": "伊朗军方宣布成功击落一架美军MQ-9“死神”察打一体无人机",
+        "summary": "据伊朗媒体报道，伊朗军队防空部队利用国产防空系统，在霍尔木兹海峡以东空域成功击落了一架美军MQ-9侦察无人机，中东紧张局势再度升级。",
+        "full_text": "据伊朗媒体14日综合报道，伊朗军队通过官方渠道宣布，一架美军MQ-9“死神”无人机在霍尔木兹海峡以东空域飞行时被伊朗军方成功击落。报道称，此次军事行动是由伊朗军队防空部队依托其国产先进防空系统独立执行并完成的，展现了伊军在波斯湾及霍尔木兹海峡关键战略通道上的区域防空打击与电子对抗能力。\n\nMQ-9作为美军主力察打一体高空长航时无人机，其在霍尔木兹海峡敏感空域的折戟无疑将进一步推高当前本已错综复杂的中东地缘政治紧张局势。截至目前，美国军方尚未就该无人机被击落的具体细节和航行意图发表正式声明，各方正密切关注事态的发展及其对地区航运和军事对峙的后续影响。",
+        "image_url": "",
+        "source": "中新网要闻",
+        "source_url": "https://www.chinanews.com.cn/gj/2026/12-14/10748064.shtml"
+      },
+      {
+        "article_id": "art-13",
+        "category_id": "china",
+        "category_name": "🇨🇳 国内热点与社会民生",
+        "title": "深度探讨：在人工智能全面渗透的时代，什么样的思政教师才不会被替代",
+        "summary": "面对AI在备课、生成案例及批阅上的强大辅助能力，思政课教师的核心优势在于扎根现实中国的“一手经验”与不可替代的“人际生命担保”。",
+        "full_text": "随着“人工智能+教育”行动计划的深入推进，教育界正迎来前所未有的数字素养升级。然而，当检索、备课、生成教案甚至批阅作业都可以轻松外包给大模型时，一个根本性问题浮出水面：思政课教师身上究竟有什么是无法被机器替代的？答案在于“一手经验”与“现实解释”。人工智能学习的是人类已言说的文本，而缄默知识和具身的社会实践却不在其训练集内。二手信息提供关于社会的知识，而一手经验才能提供对社会的深刻理解。\n\n大思政课的本质是社会大课堂的转译者，要求教师以自身的“前理解”去实现理论视域与学生生活的视域融合。最危险的情况并非机器讲错，而是人工智能生成看似完美的“正确的空话”——它们虽无硬伤，却空无一物，抽空了具体生命的真切感知。教育本质上是“我-你”的灵魂碰撞，学生在教师这一真实生命身上确认道理的重量。技术愈发便利的时代，教师更应当走出教室，把精力投向机器无法代偿的社会实践中去。",
+        "image_url": "",
+        "source": "中新网要闻",
+        "source_url": "https://www.chinanews.com.cn/edu/2026/12-14/10748063.shtml"
+      }
+    ],
+    "wechat_markdown": "## 📋 今日三大核心看点\n- 🍎 传苹果将于2027年迎来历史上最大产品狂潮，智能眼镜、折叠屏及iPhone新品齐发。\n- 🥤 宗馥莉面临艰难突围：宏胜集团定下300亿目标，但娃哈哈商标授权到期引发产权与市场博弈。\n- 📉 Wall Street股市遭遇连续阴跌，AI基建融资担忧及美联储2027年降息预期压制市场情绪。\n\n## 🤖 科技与 AI 动态\n\n### 传苹果2027年将迎来史上最大产品狂潮：智能眼镜与全系iPhone蓄势待发\n![传苹果2027年将迎来史上最大产品狂潮：智能眼镜与全系iPhone蓄势待发](https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024)\n据彭博社名记Mark Gurman透露，苹果为庆祝iPhone诞生20周年，将在2027年迎来公司历史上规模最大的产品密集发布期，推出首款智能眼镜、新一代iPhone及全面升级的AI服务器。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-1) · 来源：TechCrunch AI\n\n### 大神成功将原生macOS系统移植至OnePlus Pad 2 Pro安卓平板\n![大神成功将原生macOS系统移植至OnePlus Pad 2 Pro安卓平板](https://opengraph.githubassets.com/e1c3687aafff5370ea42866e393c93e7655fd2b5b4421f0dee79ff37c0b449bc/yzddmr6/onepluspad-2pro-macos)\n开源极客社区近日成功将原生macOS系统移植到一加Pad 2 Pro平板上，使其完美支持触控、压感手写笔和磁吸键盘，骁龙8 Elite芯片展现出强劲的跨平台性能。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-2) · 来源：Hacker News Frontpage\n\n## 💼 财经与商业\n\n### 美股期指周日晚间小幅回升，华尔街正艰难应对AI基建融资担忧\n![美股期指周日晚间小幅回升，华尔街正艰难应对AI基建融资担忧](https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080)\n受上周股市连续下滑影响，美股股指期货在周日晚间出现小幅反弹。市场正密切评估AI基建融资风险、通胀压力以及美联储未来可能的加息路径。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-3) · 来源：CNBC Top News\n\n### 塞尔维亚国防工厂爆炸事故死亡人数升至14人，全国强化安全警戒\n![塞尔维亚国防工厂爆炸事故死亡人数升至14人，全国强化安全警戒](https://image.cnbcfm.com/api/v1/image/108569761-1797069282132-gettyimages-2308893976-AFP_E2B62J3.jpeg?v=1797069295&w=1920&h=1080)\n塞尔维亚首都贝尔格莱德郊区一家国有炸药厂发生严重连环爆炸，导致14人死亡、逾1700人受伤。当局已将安全级别提升至最高，并不排除蓄意破坏的可能。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-4) · 来源：CNBC Top News\n\n### 美联储主席沃什将面临库克案考验，白宫听证会直击央行独立性\n![美联储主席沃什将面临库克案考验，白宫听证会直击央行独立性](https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080)\n白宫针对美联储理事丽莎·库克的房贷欺诈指控举行前所未有听证会，这不仅直接挑战美联储独立性，也将新任主席凯文·沃什推上了艰难抉择的风口浪尖。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-5) · 来源：CNBC Top News\n\n### 乌克兰迎战严冬展现战场韧性，却难掩能源基建与空袭危机\n![乌克兰迎战严冬展现战场韧性，却难掩能源基建与空袭危机](https://image.cnbcfm.com/api/v1/image/108569837-1797200577156-gettyimages-2308164974-AFP_D9QY3YN.jpeg?v=1797200597&w=1920&h=1080)\n军事分析显示乌克兰在今年冬季拥有数年来最强的战场阵地，但俄罗斯持续升级的空袭与AI自动化打击正令乌克兰的民用电网和城市安全面临严峻考验。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-6) · 来源：CNBC Top News\n\n## 🌍 国际时政与全球要闻\n\n### 塞国炸药厂爆炸灾难已致14死逾千七人伤，数千居民流离失所\n![塞国炸药厂爆炸灾难已致14死逾千七人伤，数千居民流离失所](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg)\n塞尔维亚巴里奇炸药厂大爆炸的死亡人数攀升至14人，超过6000名居民被迫疏散。塞全国进入三天哀悼期，爆炸产生的余震与残留物清理工作仍在艰难持续。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-7) · 来源：BBC World\n\n### 著名摇滚乐队Journey鼓手迪恩·卡斯特罗诺沃去世，享年62岁\n![著名摇滚乐队Journey鼓手迪恩·卡斯特罗诺沃去世，享年62岁](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg)\n美国传奇摇滚乐队Journey及奥兹·奥斯本的前鼓手迪恩·卡斯特罗诺沃在亚利桑那州突发医疗紧急情况去世，享年62岁，引发音乐界广泛哀悼。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-8) · 来源：BBC World\n\n### 美全境举行集会悼念遇害华裔厨师梁杰才，家属呼吁停止仇恨走向团结\n![美全境举行集会悼念遇害华裔厨师梁杰才，家属呼吁停止仇恨走向团结](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg)\n全美数十座城市数十万人走上街头，抗议华裔厨师梁杰才在纽约地铁遇害案。遇害人家属赴美参加葬礼并呼吁各界以团结化解仇恨，推动亚裔权益保障。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-9) · 来源：BBC World\n\n### 邦迪海滩枪击惨案一周年：澳洲社会在伤痛与分裂中寻找治愈之光\n![邦迪海滩枪击惨案一周年：澳洲社会在伤痛与分裂中寻找治愈之光](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4aa/live/52a78b60-f540-11f1-8195-9b194497d3ab.jpg)\n澳大利亚邦迪海滩枪击惨案过去整整一年，夺走15条生命的枪声依旧回荡在人们心中。遇难者家属与整个澳洲社会仍在尝试面对创伤、重塑裂痕中的希望。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-10) · 来源：BBC World\n\n## 🇨🇳 国内热点与社会民生\n\n### 甘肃白银市会宁县发生5.8级地震：多地有明显震感，正逢降雪天气\n甘肃白银市会宁县清晨发生5.8级地震，震源深度10公里。兰州及周边青海、宁夏多地有明显震感，灾区正经历严寒降雪天气，当地正全力排查灾情。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-11) · 来源：中新网要闻\n\n### 伊朗军方宣布成功击落一架美军MQ-9“死神”察打一体无人机\n据伊朗媒体报道，伊朗军队防空部队利用国产防空系统，在霍尔木兹海峡以东空域成功击落了一架美军MQ-9侦察无人机，中东紧张局势再度升级。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-12) · 来源：中新网要闻\n\n### 深度探讨：在人工智能全面渗透的时代，什么样的思政教师才不会被替代\n面对AI在备课、生成案例及批阅上的强大辅助能力，思政课教师的核心优势在于扎根现实中国的“一手经验”与不可替代的“人际生命担保”。\n👉 [📖 点击阅读详细中文全文](https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html#art-13) · 来源：中新网要闻\n\n## 🔍 本期播客深度拆解话题\n1. 苹果2027年“产品狂潮”与AI生态布局\n2. 宗馥莉与娃哈哈的产权困局与独立突围\n3. AI革命对企业生产力与密码学地基的冲击",
+    "audio_rel_path": "episodes/2026-12-14.mp3",
+    "html_rel_path": "episodes/2026-12-14.html",
+    "duration_seconds": 745,
+    "file_size_bytes": 8938794,
+    "pub_date_rfc2822": "Sun, 13 Dec 2026 23:28:50 +0000"
+  },
+  {
     "date_str": "2026-12-13",
     "title": "赛博豆浆油条 | 12月13日：塞尔维亚工厂爆炸及全球AI密码学震撼",
     "summary_one_liner": "今日聚焦塞尔维亚军工厂重大爆炸事故、美国短期拨款法案化解停摆危机，以及AI密码学突破引发的全球安全大考与商业变革。",
