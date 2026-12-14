@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Sun, 13 Dec 2026 23:28:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:44:29 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,97 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月15日：AI重塑编程与大模型行业格局</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-15</guid>
+      <pubDate>Mon, 14 Dec 2026 23:44:29 +0000</pubDate>
+      <description><![CDATA[今日聚焦 DeepSeek 联合昇腾推出重磅更新、Oracle 云业务强劲增长以及全球大模型与合规监管的最新动态。]]></description>
+      <itunes:summary>今日聚焦 DeepSeek 联合昇腾推出重磅更新、Oracle 云业务强劲增长以及全球大模型与合规监管的最新动态。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 DeepSeek 发布新模型，携手华为昇腾与英伟达联合训练，大幅强化自主电脑操作与许愿式编程能力。</li>
+<li>💼 Oracle 第二季度财报超预期，云收入大增 38% 且指引强劲，AI 基础设施建设推动债务与资本支出攀升。</li>
+<li>🌍 G20 峰会期间美俄首脑备受瞩目，特朗普称普京同意俄乌将在圣诞节期间实施短暂停火。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>美24州总检察长联手起诉，试图阻止预测市场开放体育博彩</h3>
+<p><img alt="美24州总检察长联手起诉，试图阻止预测市场开放体育博彩" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+由24个州总检察长组成的联盟对美国商品期货交易委员会（CFTC）提起诉讼，旨在阻止一项允许Kalshi和Polymarket等预测市场提供体育赌博的联邦新规。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-1">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>Kodiak 在德州启动日常无人驾驶货运，加速追赶自动驾驶头部梯队</h3>
+<p><img alt="Kodiak 在德州启动日常无人驾驶货运，加速追赶自动驾驶头部梯队" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+自动驾驶货运公司 Kodiak 正式在德克萨斯州公路上移除安全员，开启达拉斯与休斯敦之间的宜家日常无人驾驶货运业务。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-2">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h3>法国财政部总库遭遇网络攻击，部分关键系统紧急离线排查</h3>
+<p><img alt="法国财政部总库遭遇网络攻击，部分关键系统紧急离线排查" src="https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg" /><br />
+法国经济部下属的财政总署（DG Trésor）信息系统遭到网络攻击，黑客利用近期微软应用软件的漏洞实施入侵。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-3">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>美国环保署计划关闭维护30年的历史网络档案库，引发研究界担忧</h3>
+<p><img alt="美国环保署计划关闭维护30年的历史网络档案库，引发研究界担忧" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" /><br />
+美国环境保护署（EPA）宣布将于12月31日关闭其可搜索的公共网络历史档案库，此举遭到科学界和公共卫生倡导者的强烈反对。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-4">📖 点击阅读详细中文全文</a> · 来源：The Verge</p>
+<h2>💼 财经与商业</h2>
+<h3>特朗普媒体集团股东批准与核聚变公司合并，股价盘后微跌</h3>
+<p><img alt="特朗普媒体集团股东批准与核聚变公司合并，股价盘后微跌" src="https://image.cnbcfm.com/api/v1/image/108347552-1786393832832-gettyimages-2288110088-img_3986.jpeg?v=1793773271&amp;w=1920&amp;h=1080" /><br />
+美国总统特朗普旗下媒体公司（TMTG）的股东投票通过了与陷入资金困境的私营核聚变初创公司 TAE Technologies 的全股票合并协议。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>甲骨文第二财季业绩与指引双双超预期，云业务营收大涨 80%</h3>
+<p><img alt="甲骨文第二财季业绩与指引双双超预期，云业务营收大涨 80%" src="https://image.cnbcfm.com/api/v1/image/108469762-1793120289990-Screenshot_2026-10-27_at_125751_PM.png?v=1797032359&amp;w=1920&amp;h=1080" /><br />
+甲骨文发布的第二财季财报表现亮眼，得益于激进的 AI 基础设施扩张，云收入实现大幅飙升，并给出了超出华尔街预期的当前季度指引。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美国联邦法官驳回司法部对前FBI局长科米泄密案的刑事指控</h3>
+<p><img alt="美国联邦法官驳回司法部对前FBI局长科米泄密案的刑事指控" src="https://image.cnbcfm.com/api/v1/image/108231156-17640110462025-11-24t174930z_656884731_rc243ia2k146_rtrmadp_0_usa-trump-comey.jpeg?v=1764011086&amp;w=1920&amp;h=1080" /><br />
+美国联邦法官于周一正式驳回了司法部对前联邦调查局（FBI）局长詹姆斯·科米在2016年涉嫌泄露机密信息的刑事诉讼。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-7">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>苹果推迟发布 Apple Watch 监听类 AI 功能以回应外界反馈</h3>
+<p><img alt="苹果推迟发布 Apple Watch 监听类 AI 功能以回应外界反馈" src="https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&amp;w=1920&amp;h=1080" /><br />
+苹果公司周一宣布，原定于随新系统发布的 Apple Watch 人工智能对话摘要与回溯功能将延期推出，以进一步优化并完善社区反馈。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-8">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>纽约地铁亚裔厨师遇袭身亡案开庭：17岁嫌疑人对谋杀指控不认罪</h3>
+<p><img alt="纽约地铁亚裔厨师遇袭身亡案开庭：17岁嫌疑人对谋杀指控不认罪" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg" /><br />
+在纽约地铁遭暴力袭击身亡的42岁中国移民厨师梁杰凯案迎来进展，17岁主犯在布鲁克林刑事法庭对谋杀指控表示不认罪。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>埃森科特出任以色列新首相，摩洛哥宣布任命首任驻以大使</h3>
+<p><img alt="埃森科特出任以色列新首相，摩洛哥宣布任命首任驻以大使" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg" /><br />
+在加迪·埃森科特出任以色列新首相后，摩洛哥国王穆罕默德六世宣布任命该国历史上首位驻以色列大使，将双边外交关系全面升级为大使馆。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-10">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>英国军事首长警告：未来一年英军部分国防防务能力将降至历史最低点</h3>
+<p><img alt="英国军事首长警告：未来一年英军部分国防防务能力将降至历史最低点" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81c/live/ecbb4c00-f7f2-11f1-a177-cdd300155b36.jpg" /><br />
+英国国防参谋长理查德·奈顿爵士警告称，随着老旧装备退役与新项目青睐衔接出现真空，英国部分国防防务能力将在未来一年左右跌至最低谷。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-11">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>普京在 G20 峰会上连线反驳乌克兰战争为“侵略”，英国首相呼吁立即停火</h3>
+<p><img alt="普京在 G20 峰会上连线反驳乌克兰战争为“侵略”，英国首相呼吁立即停火" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg" /><br />
+俄罗斯总统普京通过视频连线在特朗普主持的 G20 峰会上坚称对乌战争“并非侵略”，英国首相安迪·伯恩汉则当场呼吁俄罗斯立即停止杀戮。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-12">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>七部门联合部署协同监管，重拳整治职业技能评价虚假乱象</h3>
+<p>人社部等七部门近日联合印发通知，部署加强职业技能评价协同监管，严厉打击假冒权威、虚假营销及违规发证收费等行业乱象。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-13">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>揭秘“求职陪跑”骗局：高价辅导变身AI生成内容，退费条件层层加码</h3>
+<p>招聘季火热催生了高价“求职陪跑”服务，但调查发现其中暗藏导师身份造假、简历违规代做及苛刻霸王条款等诸多套路。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-14">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>特朗普：已与普京通电话，俄乌双方同意在圣诞节期间短暂停火</h3>
+<p>美国总统特朗普在G20峰会期间宣布，他刚刚与俄罗斯总统普京进行了电话交谈，双方确认俄乌将在圣诞节期间实施短暂停火。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-15">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>DeepSeek-V4.1 发布：携手昇腾与英伟达联合训练，全面进化电脑操作智能体</h3>
+<p><img alt="DeepSeek-V4.1 发布：携手昇腾与英伟达联合训练，全面进化电脑操作智能体" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg" /><br />
+DeepSeek 重磅发布 V4.1-Flash-1214 新模型，首次采用华为昇腾与英伟达联合训练，大幅提升长程任务执行与自主电脑操作能力。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html#art-16">📖 点击阅读详细中文全文</a> · 来源：爱范儿</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>国产AI硬件与大模型协同：DeepSeek-V4.1的突破与生态意义</li>
+<li>AI 编程赛道冰火两重天：应用构建平台的头部效应与洗牌</li>
+<li>云厂商与AI基建的财务博弈：Oracle的狂飙与债务考验</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.mp3" length="9165120" type="audio/mpeg" />
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月14日：苹果2027年迎史诗级产品狂潮</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-14.html</link>
