@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Mon, 14 Dec 2026 23:44:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:46:05 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,80 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月16日：美欧大模型与AI硬件激烈博弈，国内产业加速升级</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-16</guid>
+      <pubDate>Tue, 15 Dec 2026 23:46:05 +0000</pubDate>
+      <description><![CDATA[今日聚焦 Goodfire 获 2 亿美元融资、谷歌推出 Gemini Decision 2、俄乌最大规模战俘交换以及中国冰雪装备产业热潮。]]></description>
+      <itunes:summary>今日聚焦 Goodfire 获 2 亿美元融资、谷歌推出 Gemini Decision 2、俄乌最大规模战俘交换以及中国冰雪装备产业热潮。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 开放权重与决策模型崛起：Nvidia与谷歌相继推出新一代决策模型，加速推动轻量级、低延迟AI任务的商业化落地。</li>
+<li>💼 跨界并购与政策收紧：恒尚节能5.5亿元押注存储标的金胜电子，纽约市紧随西雅图成全美第二个禁行个性化定价城市。</li>
+<li>🌍 全球地缘与文旅变革：俄乌开启战争以来最大规模战俘交换，达芬奇《最后的晚餐》将上调票价并升级安防保护。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>AI安全独角兽Goodfire完成2亿美元C轮融资，估值达21亿美元</h3>
+<p><img alt="AI安全独角兽Goodfire完成2亿美元C轮融资，估值达21亿美元" src="https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701" /><br />
+专注于AI行为解释与模型安全审计的初创公司Goodfire宣布完成由NEA领投的2亿美元C轮融资，估值攀升至21亿美元。该公司近期已被OpenAI引入协助其进行新一轮的安全合规审计。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-1">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>谷歌发布全新Gemini Decision 2，赋能原生多模态与超长文本场景</h3>
+<p><img alt="谷歌发布全新Gemini Decision 2，赋能原生多模态与超长文本场景" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png" /><br />
+谷歌 DeepMind 正式发布决策模型 Gemini Decision 2，在 Artificial Analysis 决策指数中名列前茅。该模型保持每百万输入 Token 仅 0.10 美元的极低价格，全面支持文本、图像、音频及 PDF。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-2">📖 点击阅读详细中文全文</a> · 来源：Hacker News Frontpage</p>
+<h3>英伟达推开源权重决策模型Nemotron 3.5，加速进军轻量级AI赛道</h3>
+<p><img alt="英伟达推开源权重决策模型Nemotron 3.5，加速进军轻量级AI赛道" src="https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900" /><br />
+英伟达紧跟行业趋势发布了首款开源权重的决策模型 Nvidia Nemotron 3.5 Decision。这款 80 亿参数的模型支持用户基于自有数据二次训练，并针对英伟达硬件进行了深度调优。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-3">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h2>💼 财经与商业</h2>
+<h3>纽约市通过新法案，正式成为全美第二个禁止“个性化定价”的城市</h3>
+<p><img alt="纽约市通过新法案，正式成为全美第二个禁止“个性化定价”的城市" src="https://image.cnbcfm.com/api/v1/image/108253789-17685996492026-01-16t213705z_1768130865_rc2i2ja19qz1_rtrmadp_0_costco-usa.jpeg?v=1768599724&amp;w=1920&amp;h=1080" /><br />
+继西雅图之后，纽约市于本周一正式立法禁止企业利用个人浏览和消费数据实施“个性化定价”（监视定价）。此举旨在保护消费者免受 AI 驱动的动态差异化定价侵害。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>俄乌冲突开启最大规模战俘交换：首批千人在白俄罗斯完成交接</h3>
+<p><img alt="俄乌冲突开启最大规模战俘交换：首批千人在白俄罗斯完成交接" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg" /><br />
+莫斯科与基辅于本周二在白俄罗斯边境启动了战争爆发以来最大规模的战俘交换。双方首批各释放 500 人，预计最终交换总人数将超过 3000 人。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-5">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>米兰修缮莱昂纳多名作《最后的晚餐》，宣布上调门票价格</h3>
+<p><img alt="米兰修缮莱昂纳多名作《最后的晚餐》，宣布上调门票价格" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg" /><br />
+收藏列奥纳多·达·芬奇名作《最后的晚餐》的意大利米兰圣玛丽亚感恩教堂博物馆宣布，将门票价格由 15 欧元上调至 25 欧元，并同步升级馆内温控与数字化导览设施。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-6">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>美国总统特朗普同意在BBC百亿美元诽谤诉讼中接受宣誓质证</h3>
+<p><img alt="美国总统特朗普同意在BBC百亿美元诽谤诉讼中接受宣誓质证" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg" /><br />
+美国总统特朗普针对英国广播公司（BBC）提起的高达 100 亿美元诽谤诉讼有了新进展。其律师确认特朗普将于明年 1 月 19 日起连续两日接受总计 7 小时的庭前宣誓质证。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>冰雪“冷资源”持续释放热动能，河北张家口装备产业迎来产销两旺</h3>
+<p>新雪季大幕拉开，河北张家口崇礼滑雪场客流暴增，强劲带动了上游冰雪装备制造业。前三季度园区工业产值达 1.75 亿元，出口额同比增长 159%，国产化率与海外订单实现双突破。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-8">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>江苏连云港一公司因“奶茶禁令”遭热议：企业管理当守边界与法治</h3>
+<p>江苏连云港某公司因实施“员工在办公区喝奶茶罚款 2000 元”的内部禁令引发舆论广泛关注。涉事公司随后发布通告取消该规定，并承诺过往罚款一律双倍返还。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-9">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>习近平出席二十国集团领导人峰会，就能源与创新议题发表重要讲话</h3>
+<p>中国国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”两大核心议题发表重要讲话，系统阐述中国主张与全球合作倡议。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-10">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>AI漫剧掀起“抽卡师”求职热潮：在盲盒般的提示词世界里找镜头</h3>
+<p>随着 AI 漫剧的爆红，被称为“AI抽卡师”的新兴职业应运而生。从业者通过将剧本转化为提示词并在大量生成结果中筛选可用镜头的“抽卡”方式，重塑着数字内容创作的产业链。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-11">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>💡 行业深度与商业洞察</h2>
+<h3>幕墙主业失速寻求转型，恒尚节能拟 5.5 亿元跨界收购存储标的金胜电子</h3>
+<p><img alt="幕墙主业失速寻求转型，恒尚节能拟 5.5 亿元跨界收购存储标的金胜电子" src="https://images.tmtpost.com/uploads/images/2026/12/9427714b80400bc2dea883d93ee640e3_1797346784.png" /><br />
+主营建筑幕墙的恒尚节能发布重大资产收购更新方案，拟以 5.5 亿元现金加股份全资收购金胜电子 100% 股权，试图切入固态存储赛道开辟第二增长曲线，引发市场对其业绩承诺与估值合理性的关注。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html#art-12">📖 点击阅读详细中文全文</a> · 来源：钛媒体</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>决策模型（Decision Model）的爆发与多模态轻量化竞争</li>
+<li>中美算力净评估与全球半导体产业链地理分布重构</li>
+<li>传统制造业跨界转型：恒尚节能 5.5 亿跨界收购存储标的</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.mp3" length="11101447" type="audio/mpeg" />
+      <itunes:duration>00:15:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月15日：AI重塑编程与大模型行业格局</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-15.html</link>
