@@ -9,7 +9,7 @@
     <atom:link href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <language>zh-cn</language>
     <description><![CDATA[每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。]]></description>
-    <lastBuildDate>Tue, 15 Dec 2026 23:46:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:58:43 +0000</lastBuildDate>
     <itunes:subtitle>阿乐的每日晨间深度新闻播客</itunes:subtitle>
     <itunes:author>阿乐 &amp; AI 晨间编辑部</itunes:author>
     <itunes:summary>每天早上 7:00 前准时上桌的热乎赛博早点：双人对话深度解读科技AI、财经商业、国际时政、国内热点与行业洞察，陪伴通勤路上的 15–20 分钟。</itunes:summary>
@@ -28,6 +28,83 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>赛博豆浆油条 | 12月17日：谷歌发布网络安全大模型 Titanium 与全球科技及地缘政治变局</title>
+      <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html</link>
+      <guid isPermaLink="false">cyber-doujiang-2026-12-17</guid>
+      <pubDate>Wed, 16 Dec 2026 22:58:43 +0000</pubDate>
+      <description><![CDATA[本期聚焦谷歌发布网络安全大模型Titanium、台积电张忠谋谈AI失控风险、美欧地缘政治摩擦以及全球资本市场的最新动荡。]]></description>
+      <itunes:summary>本期聚焦谷歌发布网络安全大模型Titanium、台积电张忠谋谈AI失控风险、美欧地缘政治摩擦以及全球资本市场的最新动荡。</itunes:summary>
+      <content:encoded><![CDATA[<h2>📋 今日三大核心看点</h2>
+<ul>
+<li>🤖 谷歌正式推出首款网络安全专用前沿大模型 Titanium，引发科技圈与安全行业高度关注。</li>
+<li>💼 华尔街银行股陷入熊市，特斯拉与 Waymo 机器人出租车步步紧逼致使 Uber 股价承压。</li>
+<li>🌍 俄乌双方进行大规模战俘交换，欧洲多国在巴黎集会推进联合反弹道导弹防御计划。</li>
+</ul>
+<h2>🤖 科技与 AI 动态</h2>
+<h3>谷歌发布首款网络安全专用大模型 Titanium，性能超越多款前沿竞品</h3>
+<p><img alt="谷歌发布首款网络安全专用大模型 Titanium，性能超越多款前沿竞品" src="https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024" /><br />
+谷歌于周三正式推出首款专为网络安全设计的前沿大模型 Titanium，旨在处理漏洞发现、渗透测试和恶意软件逆向等七大核心安全任务。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-1">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>美国多州总检察长联手起诉多家顶尖 AI 巨头，称无需新立法即可规制前沿 AI</h3>
+<p><img alt="美国多州总检察长联手起诉多家顶尖 AI 巨头，称无需新立法即可规制前沿 AI" src="https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692" /><br />
+来自罗德岛、肯塔基、新墨西哥和新罕布什尔等州的跨党派总检察长联合对 Alphabet、OpenAI、Meta 及 SpaceX 等国内外 AI 巨头提起诉讼。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-2">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h3>英伟达 CEO 黄仁勋卷入丑闻风波，牵涉跨国国家安全调查与高层人事震动</h3>
+<p><img alt="英伟达 CEO 黄仁勋卷入丑闻风波，牵涉跨国国家安全调查与高层人事震动" src="https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024" /><br />
+英伟达联合创始人兼 CEO 黄仁勋近期陷入舆论漩涡，其个人私生活与跨国 AI 基础设施公司的芯片流向调查引发华盛顿高度关注。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-3">📖 点击阅读详细中文全文</a> · 来源：TechCrunch AI</p>
+<h2>💼 财经与商业</h2>
+<h3>Uber 终结史无前例的九连跌，但机器人出租车带来的长期竞争压力仍悬顶</h3>
+<p><img alt="Uber 终结史无前例的九连跌，但机器人出租车带来的长期竞争压力仍悬顶" src="https://image.cnbcfm.com/api/v1/image/108481736-1793295481069-gettyimages-2288234385-UBER_EARNS.jpeg?v=1793295507&amp;w=1920&amp;h=1080" /><br />
+网约车巨头 Uber 在周三盘中创下 2024 年 8 月以来新低后强势反弹，终结了创纪录的 9 个交易日连跌，但 Waymo 和特斯拉的快速崛起令华尔街担忧。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-4">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>美股银行板块遭遇纪录十二连跌并正式滑入熊市，双重阴霾笼罩金融行业</h3>
+<p><img alt="美股银行板块遭遇纪录十二连跌并正式滑入熊市，双重阴霾笼罩金融行业" src="https://image.cnbcfm.com/api/v1/image/108571020-1797457475395-108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797457496&amp;w=1920&amp;h=1080" /><br />
+SPDR标普银行ETF遭遇史上最长的 12 个交易日连续下跌，在收益率曲线趋平与网络安全风险加剧的双重夹击下宣告坠入熊市。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-5">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h3>嘉信理财旗下经典交易平台 Thinkorswim 突发桌面端故障，引发市场对底层系统担忧</h3>
+<p><img alt="嘉信理财旗下经典交易平台 Thinkorswim 突发桌面端故障，引发市场对底层系统担忧" src="https://image.cnbcfm.com/api/v1/image/107208281-1678799381376-gettyimages-1248203645-AFP_33BA7HL.jpeg?v=1679069068&amp;w=1920&amp;h=1080" /><br />
+美国金融巨头嘉信理财的桌面在线交易平台 Thinkorswim 在周三遭遇技术故障，虽然移动端和网页端正常运作，但仍加剧了市场对网络脆弱性的焦虑。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-6">📖 点击阅读详细中文全文</a> · 来源：CNBC Top News</p>
+<h2>🌍 国际时政与全球要闻</h2>
+<h3>拉脱维亚安保人员因长期替俄罗斯情报机构从事间谍活动被判重刑</h3>
+<p><img alt="拉脱维亚安保人员因长期替俄罗斯情报机构从事间谍活动被判重刑" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png" /><br />
+里加地方法院周三对拉脱维亚公民伊戈尔·安德烈耶夫作出判决，因其搜集边境及北约军队情报并输送给俄罗斯 FSB，判处近九年监禁。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-7">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>美国最高法院同意审理特朗普针对 E·让·卡罗尔案的 8300 万美元裁决上诉</h3>
+<p><img alt="美国最高法院同意审理特朗普针对 E·让·卡罗尔案的 8300 万美元裁决上诉" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg" /><br />
+美国最高法院周三宣布，将审理美国司法部代表总统特朗普提出的上诉，核心涉及联邦雇员免受职务行为个人责任追究的西弗尔法案。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-8">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h3>联合国驻叙利亚维和部队遭以色列炮火袭击，致四名尼泊尔维和人员殉职</h3>
+<p><img alt="联合国驻叙利亚维和部队遭以色列炮火袭击，致四名尼泊尔维和人员殉职" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg" /><br />
+以色列军队在戈兰高地南部叙利亚一侧的炮击误击联合国维和设施，造成 4 名尼泊尔籍维和士兵身亡、12 人受伤，引发国际社会强烈谴责。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-9">📖 点击阅读详细中文全文</a> · 来源：BBC World</p>
+<h2>🇨🇳 国内热点与社会民生</h2>
+<h3>塞尔维亚巴里奇军工厂爆炸大火已被扑灭，搜救与安全监测工作持续进行</h3>
+<p>塞尔维亚内务部通报称，发生严重爆炸事故的巴里奇“第一火花”军工厂大火已完全扑灭，消防救援人员正全力防止复燃并清查失联人员。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-10">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>“反弹道导弹联盟”会议在巴黎举行，马克龙宣布欧洲防空拦截系统即将测试</h3>
+<p>法国总统马克龙与到访的乌克兰总统泽连斯基在巴黎主持召开反弹道导弹联盟会议，加速推进欧洲自主防空能力建设并减少对美依赖。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-11">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>英国 11 月 CPI 同比涨幅持平于 3.6%，央行连续加息预期依然高悬</h3>
+<p>英国国家统计局公布最新数据显示 11 月通胀率保持在 3.6% 不变，虽然短期燃油价格回落压制了涨势，但核心内生压力仍存。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-12">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h3>俄乌两国在白俄罗斯边境展开为期两天的大规模换俘行动，共计交接 2004 名军人</h3>
+<p>俄罗斯与乌克兰在白俄罗斯戈梅利州边境完成了迄今最大规模的换俘行动，在阿联酋和美国斡旋下，双方连续两日各自交换了 1002 名被俘军人。<br />
+👉 <a href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.html#art-13">📖 点击阅读详细中文全文</a> · 来源：中新网要闻</p>
+<h2>🔍 本期播客深度拆解话题</h2>
+<ol>
+<li>谷歌 Gemini Titanium 的发布与网络安全 AI 的双刃剑效应</li>
+<li>台积电创办人张忠谋谈 AI 风险：超越工具范畴的失控可能</li>
+<li>传统金融与科技巨头面临双重逆风：从银行股熊市到反垄断质询</li>
+</ol>]]></content:encoded>
+      <enclosure url="https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-17.mp3" length="9923130" type="audio/mpeg" />
+      <itunes:duration>00:13:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://1642479344-Leo.github.io/cyber-doujiang-podcast/cover.jpg" />
+    </item>
     <item>
       <title>赛博豆浆油条 | 12月16日：美欧大模型与AI硬件激烈博弈，国内产业加速升级</title>
       <link>https://1642479344-Leo.github.io/cyber-doujiang-podcast/episodes/2026-12-16.html</link>
